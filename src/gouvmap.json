@@ -10933,8 +10933,8 @@
                 "grade": "",
                 "texte_reference": [
                   {
-                    "libelle": "JORF n°0266 du 14 novembre 2026",
-                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055087871"
+                    "libelle": "JORF n°0294 du 17 décembre 2026",
+                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273479"
                   }
                 ],
                 "adresse_courriel": []
@@ -13769,8 +13769,8 @@
                         "grade": "",
                         "texte_reference": [
                           {
-                            "libelle": "JORF n°0258 du 1 novembre 2025",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052473777"
+                            "libelle": "JORF n°0292 du 15 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253404"
                           }
                         ],
                         "adresse_courriel": []
@@ -13808,8 +13808,8 @@
                         "grade": "",
                         "texte_reference": [
                           {
-                            "libelle": "JORF n°0152 du 1 juillet 2026",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054361855"
+                            "libelle": "JORF n°0292 du 15 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253404"
                           }
                         ],
                         "adresse_courriel": []
@@ -18164,7 +18164,7 @@
                             "adresse_courriel": [
                               {
                                 "libelle": "",
-                                "valeur": "guillaume.halard@sgg.pm.gouv.fr"
+                                "valeur": "dayann.hegesippe@sgg.pm.gouv.fr"
                               }
                             ]
                           },
@@ -21030,24 +21030,7 @@
                   ],
                   "personnes": [
                     {
-                      "personne": {
-                        "nom": "SOLLAZZI",
-                        "prenom": "Frédéric",
-                        "civilite": "M.",
-                        "grade": "administrateur de l'État",
-                        "texte_reference": [
-                          {
-                            "libelle": "JORF n°0074 du 27 mars 2025",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051381123"
-                          }
-                        ],
-                        "adresse_courriel": [
-                          {
-                            "libelle": "",
-                            "valeur": "frederic.sollazzi@pm.gouv.fr"
-                          }
-                        ]
-                      },
+                      "personne": {},
                       "fonction": "Sous-directeur",
                       "telephone": ""
                     },
@@ -22720,7 +22703,9 @@
                       "name": "Standard de Matignon",
                       "mission": "",
                       "type_organisme": "Administration centrale (ou Ministère)",
-                      "formulaire_contact": [],
+                      "formulaire_contact": [
+                        "https://www.info.gouv.fr/contact/premier-ministre"
+                      ],
                       "site_internet": [
                         {
                           "libelle": "",
@@ -22730,24 +22715,25 @@
                       "personnes": [
                         {
                           "personne": {
-                            "nom": "HENRARD",
-                            "prenom": "Catherine",
-                            "civilite": "Mme",
+                            "nom": "FRETTE",
+                            "prenom": "Olivier",
+                            "civilite": "M.",
                             "grade": "",
-                            "texte_reference": [
-                              {
-                                "libelle": "Organigramme de la DSAF, septembre 2022",
-                                "valeur": "https://www.gouvernement.fr/mission-et-composition-dsaf"
-                              }
-                            ],
+                            "texte_reference": [],
                             "adresse_courriel": []
                           },
-                          "fonction": "Cheffe du standard",
+                          "fonction": "Chef du service",
                           "telephone": ""
                         }
                       ],
                       "organigramme": [],
-                      "reseau_social": [],
+                      "reseau_social": [
+                        {
+                          "valeur": "https://www.linkedin.com/company/direction-services-administratifs-financiers-premier-ministre",
+                          "description": "",
+                          "custom_dico2": "LinkedIn"
+                        }
+                      ],
                       "texte_reference": [],
                       "type": "Service Fils",
                       "children": [
@@ -49039,25 +49025,7 @@
                       "valeur": "https://www.economie.gouv.fr/dae"
                     }
                   ],
-                  "personnes": [
-                    {
-                      "personne": {
-                        "nom": "GUIRA",
-                        "prenom": "Issiaka",
-                        "civilite": "M.",
-                        "grade": "administrateur de l'État",
-                        "texte_reference": [
-                          {
-                            "libelle": "JORF n°0152 du 2 juillet 2025",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051832640"
-                          }
-                        ],
-                        "adresse_courriel": []
-                      },
-                      "fonction": "Sous-directeur",
-                      "telephone": ""
-                    }
-                  ],
+                  "personnes": [],
                   "organigramme": [],
                   "reseau_social": [],
                   "texte_reference": [],
@@ -54361,20 +54329,8 @@
                       ],
                       "personnes": [
                         {
-                          "personne": {
-                            "nom": "CECCONI",
-                            "prenom": "Géraldine",
-                            "civilite": "Mme",
-                            "grade": "administratrice de l'État hors classe",
-                            "texte_reference": [
-                              {
-                                "libelle": "JORF n°0247 du 19 octobre 2025",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052402183"
-                              }
-                            ],
-                            "adresse_courriel": []
-                          },
-                          "fonction": "Sous-directrice",
+                          "personne": {},
+                          "fonction": "Sous-directeur",
                           "telephone": ""
                         }
                       ],
@@ -55060,6 +55016,11 @@
                           "telephone": ""
                         },
                         {
+                          "personne": {},
+                          "fonction": "Adjoint au sous-directeur",
+                          "telephone": ""
+                        },
+                        {
                           "personne": {
                             "nom": "CHARVET",
                             "prenom": "Thomas",
@@ -55073,7 +55034,7 @@
                             ],
                             "adresse_courriel": []
                           },
-                          "fonction": "Adjoint au sous-directeur",
+                          "fonction": "Chargé de mission",
                           "telephone": ""
                         }
                       ],
@@ -56105,23 +56066,19 @@
                   "personnes": [
                     {
                       "personne": {
-                        "nom": "NOURIAN",
-                        "prenom": "Florent",
-                        "civilite": "M.",
-                        "grade": "administrateur supérieur des douanes",
+                        "nom": "CHERIF",
+                        "prenom": "Alice",
+                        "civilite": "Mme",
+                        "grade": "magistrate",
                         "texte_reference": [
                           {
-                            "libelle": "JORF n°0070 du 22 mars 2026",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053708283"
-                          },
-                          {
-                            "libelle": "JORF n°0208 du 6 septembre 2026",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054798275"
+                            "libelle": "JORF n°0290 du 12 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240794"
                           }
                         ],
                         "adresse_courriel": []
                       },
-                      "fonction": "Directeur (par intérim)",
+                      "fonction": "Directrice",
                       "telephone": ""
                     },
                     {
@@ -65531,23 +65488,19 @@
                   "personnes": [
                     {
                       "personne": {
-                        "nom": "NOURIAN",
-                        "prenom": "Florent",
-                        "civilite": "M.",
-                        "grade": "administrateur supérieur des douanes",
+                        "nom": "CHERIF",
+                        "prenom": "Alice",
+                        "civilite": "Mme",
+                        "grade": "magistrate",
                         "texte_reference": [
                           {
-                            "libelle": "JORF n°0070 du 22 mars 2026",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053708283"
-                          },
-                          {
-                            "libelle": "JORF n°0208 du 6 septembre 2026",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054798275"
+                            "libelle": "JORF n°0290 du 12 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240794"
                           }
                         ],
                         "adresse_courriel": []
                       },
-                      "fonction": "Directeur (par intérim)",
+                      "fonction": "Directrice",
                       "telephone": ""
                     },
                     {
@@ -68883,6 +68836,140 @@
                       "value": 1
                     }
                   ],
+                  "value": 1
+                }
+              ],
+              "value": 1
+            },
+            {
+              "id": "e1445961-a7f4-4dcd-b9ba-90bffcf70955",
+              "name": "Mission interministérielle de coordination anti-fraude",
+              "mission": "La Mission interministérielle de coordination anti-fraude est placée, par délégation du Premier ministre, auprès du ministre chargé du Budget. Elle assure la coordination de l’ensemble des administrations et organismes publics en matière de fraude aux finances publiques (fraude aux prélèvements obligatoires fiscaux et sociaux, fraude aux prestations sociales).\r\nElle exerce une veille en matière de fraude aux aides publiques. A ce titre, la mission est chargée, avec l'appui des services d'enquêtes administratifs et judiciaires et des autorités judiciaires concernés, de cartographier les dispositifs d'aide, de contribuer à évaluer leurs vulnérabilités, de partager les bonnes pratiques, de soutenir le déploiement de filtres et de mécanismes de blocage avant le versement d'aides indues, de mettre en alerte la communauté interministérielle sur les risques et schémas de fraude identifiés, de permettre à la communauté de les expertiser et de mettre en place les synergies nécessaires à une prise en charge interservices des fraudes.",
+              "type_organisme": "Administration centrale (ou Ministère)",
+              "formulaire_contact": [
+                "https://www.demarches-simplifiees.fr/commencer/formulaire-de-contact-micaf"
+              ],
+              "site_internet": [
+                {
+                  "libelle": "",
+                  "valeur": "https://www.economie.gouv.fr/micaf"
+                }
+              ],
+              "personnes": [
+                {
+                  "personne": {
+                    "nom": "BELFAYOL",
+                    "prenom": "Éric",
+                    "civilite": "M.",
+                    "grade": "administrateur de l'État hors classe",
+                    "texte_reference": [
+                      {
+                        "libelle": "JORF n°0270 du 19 novembre 2026",
+                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055102873"
+                      }
+                    ],
+                    "adresse_courriel": []
+                  },
+                  "fonction": "chef de la mission par intérim",
+                  "telephone": ""
+                },
+                {
+                  "personne": {
+                    "nom": "FOURNIER",
+                    "prenom": "Christine",
+                    "civilite": "Mme",
+                    "grade": "",
+                    "texte_reference": [],
+                    "adresse_courriel": []
+                  },
+                  "fonction": "Cheffe de projet Enjeux numériques",
+                  "telephone": ""
+                },
+                {
+                  "personne": {
+                    "nom": "THURIES",
+                    "prenom": "Philippe",
+                    "civilite": "M.",
+                    "grade": "",
+                    "texte_reference": [],
+                    "adresse_courriel": []
+                  },
+                  "fonction": "Chef de projet Enjeux de sécurité intérieure et de la coordination des comités opérationnels départementaux anti-fraude",
+                  "telephone": ""
+                },
+                {
+                  "personne": {
+                    "nom": "ALLAGAPEN",
+                    "prenom": "Éric",
+                    "civilite": "M.",
+                    "grade": "",
+                    "texte_reference": [],
+                    "adresse_courriel": []
+                  },
+                  "fonction": "Chef de projet Enjeux fiscaux et européens",
+                  "telephone": ""
+                },
+                {
+                  "personne": {
+                    "nom": "BARBIER",
+                    "prenom": "Pierre",
+                    "civilite": "M.",
+                    "grade": "",
+                    "texte_reference": [],
+                    "adresse_courriel": []
+                  },
+                  "fonction": "Chef de projet Enjeux sociaux",
+                  "telephone": ""
+                },
+                {
+                  "personne": {},
+                  "fonction": "Cheffe de projet en charge de la cellule de veille interministérielle antifraude aux aides publiques",
+                  "telephone": ""
+                },
+                {
+                  "personne": {
+                    "nom": "FRESSIN",
+                    "prenom": "Thomas",
+                    "civilite": "M.",
+                    "grade": "",
+                    "texte_reference": [],
+                    "adresse_courriel": []
+                  },
+                  "fonction": "Chef de projet en charge de la lutte contre la criminalité numérique en matière de finances publiques",
+                  "telephone": ""
+                },
+                {
+                  "personne": {
+                    "nom": "HATILIP",
+                    "prenom": "Nathalie",
+                    "civilite": "Mme",
+                    "grade": "",
+                    "texte_reference": [],
+                    "adresse_courriel": []
+                  },
+                  "fonction": "Secrétariat de direction",
+                  "telephone": ""
+                }
+              ],
+              "organigramme": [
+                {
+                  "libelle": "Organisation de la Mission interministérielle de coordination anti-fraude (MICAF)",
+                  "valeur": "https://www.economie.gouv.fr/micaf/comprendre-la-micaf/organisation"
+                }
+              ],
+              "reseau_social": [],
+              "texte_reference": [
+                {
+                  "libelle": "Création d'une mission interministérielle de coordination anti-fraude (Décret)",
+                  "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055102873"
+                }
+              ],
+              "type": "Service Fils",
+              "children": [
+                {
+                  "name": "fiche service-public",
+                  "type": "link",
+                  "href": "https://lannuaire.service-public.fr/gouvernement/e1445961-a7f4-4dcd-b9ba-90bffcf70955",
                   "value": 1
                 }
               ],
@@ -76238,14 +76325,7 @@
                       "telephone": ""
                     },
                     {
-                      "personne": {
-                        "nom": "RIVET",
-                        "prenom": "Juliette",
-                        "civilite": "Mme",
-                        "grade": "",
-                        "texte_reference": [],
-                        "adresse_courriel": []
-                      },
+                      "personne": {},
                       "fonction": "Chargée de communication",
                       "telephone": "01 40 56 55 14"
                     },
@@ -80420,19 +80500,7 @@
                   "telephone": ""
                 },
                 {
-                  "personne": {
-                    "nom": "DE LA NOUE",
-                    "prenom": "Aurélien",
-                    "civilite": "M.",
-                    "grade": "",
-                    "texte_reference": [
-                      {
-                        "libelle": "JORF n°0044 du 21 février 2026",
-                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053524509"
-                      }
-                    ],
-                    "adresse_courriel": []
-                  },
+                  "personne": {},
                   "fonction": "Conseiller industries agro-alimentaires, économie, relations commerciales, innovation, énergie, outremer et foncier",
                   "telephone": ""
                 },
@@ -87806,20 +87874,8 @@
                           "telephone": ""
                         },
                         {
-                          "personne": {
-                            "nom": "DETAILLE",
-                            "prenom": "Anne",
-                            "civilite": "Mme",
-                            "grade": "ingénieure de l'agriculture et de l'environnement hors classe",
-                            "texte_reference": [
-                              {
-                                "libelle": "JORF n° 0113 du 15 mai 2025",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051593023"
-                              }
-                            ],
-                            "adresse_courriel": []
-                          },
-                          "fonction": "Adjointe",
+                          "personne": {},
+                          "fonction": "Adjoint",
                           "telephone": "01 49 55 52 05"
                         }
                       ],
@@ -89001,16 +89057,11 @@
                       "personnes": [
                         {
                           "personne": {
-                            "nom": "BERGER",
-                            "prenom": "Antoine",
+                            "nom": "CHEREL",
+                            "prenom": "Nicolas",
                             "civilite": "M.",
                             "grade": "administrateur de l'État",
-                            "texte_reference": [
-                              {
-                                "libelle": "JORF n°0106 du 6 mai 2026",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054037717"
-                              }
-                            ],
+                            "texte_reference": [],
                             "adresse_courriel": []
                           },
                           "fonction": "Sous-directeur",
@@ -89032,6 +89083,23 @@
                           },
                           "fonction": "Adjoint",
                           "telephone": "01 49 55 45 45"
+                        },
+                        {
+                          "personne": {
+                            "nom": "BERGER",
+                            "prenom": "Antoine",
+                            "civilite": "M.",
+                            "grade": "administrateur de l'État",
+                            "texte_reference": [
+                              {
+                                "libelle": "JORF n°0106 du 6 mai 2026",
+                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054037717"
+                              }
+                            ],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Adjoint",
+                          "telephone": ""
                         }
                       ],
                       "organigramme": [],
@@ -109369,6 +109437,23 @@
                   },
                   "fonction": "Conseiller chargé du budget, des finances locales et des questions de sécurité dans les territoires",
                   "telephone": ""
+                },
+                {
+                  "personne": {
+                    "nom": "LE ROUX",
+                    "prenom": "Eric",
+                    "civilite": "M.",
+                    "grade": "",
+                    "texte_reference": [
+                      {
+                        "libelle": "JORF n°0292 du 15 décembre 2026",
+                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253583"
+                      }
+                    ],
+                    "adresse_courriel": []
+                  },
+                  "fonction": "Conseiller décentralisation, évolutions institutionnelles, Corse",
+                  "telephone": ""
                 }
               ],
               "organigramme": [],
@@ -120359,14 +120444,14 @@
                             },
                             {
                               "personne": {
-                                "nom": "ANDRIEU",
-                                "prenom": "Maëlle",
+                                "nom": "BOUVELLE",
+                                "prenom": "Véronique",
                                 "civilite": "Mme",
-                                "grade": "ingénieure divisionnaire de l'industrie et des mines",
+                                "grade": "",
                                 "texte_reference": [],
                                 "adresse_courriel": []
                               },
-                              "fonction": "Directrice du projet Sécurité des investissements et partenariats étrangers",
+                              "fonction": "Directrice du projet Protection des actifs stratégiques pour l'économie nationale",
                               "telephone": ""
                             },
                             {
@@ -120400,12 +120485,7 @@
                             },
                             {
                               "personne": {},
-                              "fonction": "Directeur du projet Protection des actifs stratégiques",
-                              "telephone": ""
-                            },
-                            {
-                              "personne": {},
-                              "fonction": "Directeur du projet Transformation numérique",
+                              "fonction": "Directrice du projet Sécurité des investissements et partenariats étrangers",
                               "telephone": ""
                             }
                           ],
@@ -120498,17 +120578,12 @@
                             },
                             {
                               "personne": {
-                                "nom": "BERGER",
-                                "prenom": "Stéphane",
-                                "civilite": "M.",
+                                "nom": "CELIER",
+                                "prenom": "Camille",
+                                "civilite": "Mme",
                                 "grade": "",
                                 "texte_reference": [],
-                                "adresse_courriel": [
-                                  {
-                                    "libelle": "",
-                                    "valeur": "stephane.berger @finances.gouv.fr"
-                                  }
-                                ]
+                                "adresse_courriel": []
                               },
                               "fonction": "Directeur du projet Matériaux",
                               "telephone": ""
@@ -120615,14 +120690,14 @@
                             },
                             {
                               "personne": {
-                                "nom": "GUILLAUMOT",
-                                "prenom": "Théo",
-                                "civilite": "M.",
+                                "nom": "MOSSER",
+                                "prenom": "Camille",
+                                "civilite": "Mme",
                                 "grade": "",
                                 "texte_reference": [],
                                 "adresse_courriel": []
                               },
-                              "fonction": "Directeur du projet Relocalisation santé",
+                              "fonction": "Directeur du projet Industries de santé",
                               "telephone": ""
                             },
                             {
@@ -120686,18 +120761,6 @@
                             },
                             {
                               "personne": {
-                                "nom": "FRANÇOIS-PONCET",
-                                "prenom": "Thomas",
-                                "civilite": "M.",
-                                "grade": "",
-                                "texte_reference": [],
-                                "adresse_courriel": []
-                              },
-                              "fonction": "Directeur de projets Automobile",
-                              "telephone": ""
-                            },
-                            {
-                              "personne": {
                                 "nom": "BOURGEAUX",
                                 "prenom": "Jacques",
                                 "civilite": "M.",
@@ -120710,6 +120773,18 @@
                             },
                             {
                               "personne": {
+                                "nom": "FRANÇOIS-PONCET",
+                                "prenom": "Thomas",
+                                "civilite": "M.",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Directrice du projet Industrie automobile",
+                              "telephone": ""
+                            },
+                            {
+                              "personne": {
                                 "nom": "LENFANT",
                                 "prenom": "Maud",
                                 "civilite": "Mme",
@@ -120717,7 +120792,7 @@
                                 "texte_reference": [],
                                 "adresse_courriel": []
                               },
-                              "fonction": "Directrice du projet Équipementiers de l'énergie",
+                              "fonction": "Directrice du projet Industries des équipementiers de l’énergie",
                               "telephone": ""
                             },
                             {
@@ -120801,18 +120876,6 @@
                                 "adresse_courriel": []
                               },
                               "fonction": "Cheffe du pôle structurel",
-                              "telephone": ""
-                            },
-                            {
-                              "personne": {
-                                "nom": "JEANNIN",
-                                "prenom": "Thomas",
-                                "civilite": "M.",
-                                "grade": "",
-                                "texte_reference": [],
-                                "adresse_courriel": []
-                              },
-                              "fonction": "Directeur du projet Industrie, fabriqué en France",
                               "telephone": ""
                             },
                             {
@@ -121205,7 +121268,7 @@
                               }
                             ]
                           },
-                          "fonction": "Responsable du pôle régulation des plates-formes numériques",
+                          "fonction": "Cheffe du pôle Régulation des plates-formes numériques",
                           "telephone": ""
                         }
                       ],
@@ -121230,24 +121293,7 @@
                           ],
                           "personnes": [
                             {
-                              "personne": {
-                                "nom": "PALIX",
-                                "prenom": "Aurélien",
-                                "civilite": "M.",
-                                "grade": "ingénieur en chef des mines",
-                                "texte_reference": [
-                                  {
-                                    "libelle": "JORF n°0242 du 18 octobre 2023",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048219128"
-                                  }
-                                ],
-                                "adresse_courriel": [
-                                  {
-                                    "libelle": "",
-                                    "valeur": "aurelien.palix@finances.gouv.fr"
-                                  }
-                                ]
-                              },
+                              "personne": {},
                               "fonction": "Sous-directeur",
                               "telephone": ""
                             },
@@ -121374,13 +121420,15 @@
                               "telephone": "01 53 18 35 79"
                             },
                             {
-                              "personne": {},
+                              "personne": {
+                                "nom": "LEGRAND",
+                                "prenom": "Domitille",
+                                "civilite": "Mme",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
                               "fonction": "Directeur du projet Économie de la donnée",
-                              "telephone": ""
-                            },
-                            {
-                              "personne": {},
-                              "fonction": "Directeur du projet Espace",
                               "telephone": ""
                             },
                             {
@@ -121393,6 +121441,18 @@
                                 "adresse_courriel": []
                               },
                               "fonction": "Directeur du projet Filière électronique",
+                              "telephone": ""
+                            },
+                            {
+                              "personne": {
+                                "nom": "AUTISSIER",
+                                "prenom": "Jean-Baptiste",
+                                "civilite": "M.",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Directeur du projet Politique spatiale",
                               "telephone": ""
                             }
                           ],
@@ -121443,25 +121503,49 @@
                               "telephone": ""
                             },
                             {
-                              "personne": {},
-                              "fonction": "Responsable Pôle Agenda international du numérique",
-                              "telephone": ""
-                            },
-                            {
-                              "personne": {},
+                              "personne": {
+                                "nom": "DIMIER",
+                                "prenom": "Cécile",
+                                "civilite": "Mme",
+                                "grade": "administratrice de l'État hors classe",
+                                "texte_reference": [
+                                  {
+                                    "libelle": "JORF n°0230 du 2 octobre 2026",
+                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054912728"
+                                  }
+                                ],
+                                "adresse_courriel": []
+                              },
                               "fonction": "Responsable Pôle Réglementation",
                               "telephone": ""
                             },
                             {
                               "personne": {
-                                "nom": "CHKIRBANI",
-                                "prenom": "Btisam",
-                                "civilite": "Mme",
+                                "nom": "SAUVAGE",
+                                "prenom": "Frédéric",
+                                "civilite": "M.",
                                 "grade": "",
                                 "texte_reference": [],
                                 "adresse_courriel": []
                               },
-                              "fonction": "Directrice du projet Postes et presse",
+                              "fonction": "Responsable Pôle Numérique et international",
+                              "telephone": ""
+                            },
+                            {
+                              "personne": {
+                                "nom": "EL HAMDI ALAOU",
+                                "prenom": "Zineb",
+                                "civilite": "M.",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Directeur du projet Marchés postaux et inclusion numérique",
+                              "telephone": ""
+                            },
+                            {
+                              "personne": {},
+                              "fonction": "Directeur du projet Télécoms et fréquence",
                               "telephone": ""
                             }
                           ],
@@ -121583,7 +121667,7 @@
                         },
                         {
                           "id": "48239883-4d2f-480c-95a2-e3df61b91af8",
-                          "name": "Secrétariat général du Conseil national du numérique",
+                          "name": "Secrétariat général du Conseil de l’intelligence artificielle et du numérique",
                           "mission": "",
                           "type_organisme": "Administration centrale (ou Ministère)",
                           "formulaire_contact": [
@@ -121794,53 +121878,26 @@
                             },
                             {
                               "personne": {
-                                "nom": "BEAUVOIS",
-                                "prenom": "Perrine",
+                                "nom": "JACQUES",
+                                "prenom": "Noémie-Angéla",
                                 "civilite": "Mme",
-                                "grade": "administratrice de l'État",
-                                "texte_reference": [
-                                  {
-                                    "libelle": "NOR : FCPP1612090A JORF n°0121 du 26 mai 2016",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032584434"
-                                  }
-                                ],
-                                "adresse_courriel": []
-                              },
-                              "fonction": "Directrice du projet Jeux olympiques",
-                              "telephone": ""
-                            },
-                            {
-                              "personne": {
-                                "nom": "DUMAZER",
-                                "prenom": "Joris",
-                                "civilite": "M.",
-                                "grade": "administrateur de l'État",
-                                "texte_reference": [
-                                  {
-                                    "libelle": "JORF n°0047 du 25 février 2024",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049192837"
-                                  }
-                                ],
-                                "adresse_courriel": []
-                              },
-                              "fonction": "Directeur du projet Marques du tourisme et Tourisme pour tous",
-                              "telephone": ""
-                            },
-                            {
-                              "personne": {
-                                "nom": "LACOSTE",
-                                "prenom": "Olivier",
-                                "civilite": "M.",
-                                "grade": "administrateur de l'État",
+                                "grade": "",
                                 "texte_reference": [],
-                                "adresse_courriel": [
-                                  {
-                                    "libelle": "",
-                                    "valeur": "olivier.lacoste@finances.gouv.fr"
-                                  }
-                                ]
+                                "adresse_courriel": []
                               },
-                              "fonction": "Directeur du projet Affaires juridiques et européennes",
+                              "fonction": "Directrice du projet Filières et tutelles opérateurs",
+                              "telephone": ""
+                            },
+                            {
+                              "personne": {
+                                "nom": "JOUBERT",
+                                "prenom": "Marie-Pierre",
+                                "civilite": "Mme",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Directrice du projet Innovation, économie et données",
                               "telephone": ""
                             },
                             {
@@ -121852,12 +121909,31 @@
                                 "texte_reference": [],
                                 "adresse_courriel": []
                               },
-                              "fonction": "Directrice du Tourisme durable",
+                              "fonction": "Directrice du projet Tourisme durable",
                               "telephone": ""
                             },
                             {
-                              "personne": {},
-                              "fonction": "Directeur du projet Innovation, économie et données",
+                              "personne": {
+                                "nom": "MOSSER",
+                                "prenom": "Camille",
+                                "civilite": "Mme",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Directrice du projet Attractivité, sports et grands évènements sportifs",
+                              "telephone": ""
+                            },
+                            {
+                              "personne": {
+                                "nom": "THIBERGE",
+                                "prenom": "Pauline",
+                                "civilite": "Mme",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Directrice du projet Affaires juridiques",
                               "telephone": ""
                             }
                           ],
@@ -121921,14 +121997,26 @@
                             },
                             {
                               "personne": {
-                                "nom": "BÉGARDS",
-                                "prenom": "Louis",
-                                "civilite": "M.",
+                                "nom": "CHKIRBANI",
+                                "prenom": "Btisam",
+                                "civilite": "Mme",
                                 "grade": "",
                                 "texte_reference": [],
                                 "adresse_courriel": []
                               },
-                              "fonction": "Directeur du projet Commerce",
+                              "fonction": "Directeur du projet Economie des territoires",
+                              "telephone": ""
+                            },
+                            {
+                              "personne": {
+                                "nom": "GARNIER",
+                                "prenom": "Ingrid",
+                                "civilite": "Mme",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Directrice du projet Commerce",
                               "telephone": ""
                             },
                             {
@@ -121941,18 +122029,6 @@
                                 "adresse_courriel": []
                               },
                               "fonction": "Directrice du projet Artisanat et restauration",
-                              "telephone": ""
-                            },
-                            {
-                              "personne": {
-                                "nom": "HENNEBELLE",
-                                "prenom": "Paul",
-                                "civilite": "M.",
-                                "grade": "",
-                                "texte_reference": [],
-                                "adresse_courriel": []
-                              },
-                              "fonction": "Directeur du projet Territoires",
                               "telephone": ""
                             }
                           ],
@@ -122004,19 +122080,31 @@
                             },
                             {
                               "personne": {
-                                "nom": "BOYER",
-                                "prenom": "Arnaud",
-                                "civilite": "M.",
+                                "nom": "BAYAT",
+                                "prenom": "Sarah",
+                                "civilite": "Mme",
+                                "grade": "",
+                                "texte_reference": [
+                                  {
+                                    "libelle": "JORF n°0045 du 23 février 2024",
+                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049184877"
+                                  }
+                                ],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Directrice du projet Professions libérales et réglementées",
+                              "telephone": ""
+                            },
+                            {
+                              "personne": {
+                                "nom": "COLCLOUGH",
+                                "prenom": "Lorna",
+                                "civilite": "Mme",
                                 "grade": "",
                                 "texte_reference": [],
-                                "adresse_courriel": [
-                                  {
-                                    "libelle": "",
-                                    "valeur": "arnaud.boyer@finances.gouv.fr"
-                                  }
-                                ]
+                                "adresse_courriel": []
                               },
-                              "fonction": "Directeur du projet Plateformes numériques de services marchands",
+                              "fonction": "Directrice du projet Plateformes numériques de services marchands",
                               "telephone": ""
                             },
                             {
@@ -122046,11 +122134,6 @@
                                 "adresse_courriel": []
                               },
                               "fonction": "Directeur du projet Services aux entreprises",
-                              "telephone": ""
-                            },
-                            {
-                              "personne": {},
-                              "fonction": "Directrice du projet Professions réglementées et libérales",
                               "telephone": ""
                             }
                           ],
@@ -122236,6 +122319,18 @@
                             },
                             {
                               "personne": {
+                                "nom": "BOILEVE",
+                                "prenom": "Félix",
+                                "civilite": "M.",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Directeur du projet Ecosystèmes d'innovation",
+                              "telephone": ""
+                            },
+                            {
+                              "personne": {
                                 "nom": "HUGUET",
                                 "prenom": "Julie",
                                 "civilite": "Mme",
@@ -122311,13 +122406,15 @@
                               "telephone": ""
                             },
                             {
-                              "personne": {},
-                              "fonction": "Cheffe du pôle Droit public et formalités d'entreprises",
-                              "telephone": ""
-                            },
-                            {
-                              "personne": {},
-                              "fonction": "Directrice du projet Droit social et droit des entreprises",
+                              "personne": {
+                                "nom": "GREVET",
+                                "prenom": "Alexandre",
+                                "civilite": "M.",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Directeur du projet Droit de l'entreprise",
                               "telephone": ""
                             },
                             {
@@ -122330,6 +122427,18 @@
                                 "adresse_courriel": []
                               },
                               "fonction": "Directrice du projet Entrepreneuriat et développement des entreprises",
+                              "telephone": ""
+                            },
+                            {
+                              "personne": {
+                                "nom": "VIDEMENT",
+                                "prenom": "Pierre",
+                                "civilite": "M.",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Directeur du projet Droit public et formalités d’entreprise",
                               "telephone": ""
                             }
                           ],
@@ -122416,6 +122525,18 @@
                               },
                               "fonction": "Cheffe du pôle libre circulation des produits",
                               "telephone": ""
+                            },
+                            {
+                              "personne": {
+                                "nom": "JEANNIN",
+                                "prenom": "Yannick",
+                                "civilite": "M.",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Directeur du projet Normalisation",
+                              "telephone": ""
                             }
                           ],
                           "organigramme": [],
@@ -122466,16 +122587,23 @@
                             },
                             {
                               "personne": {
-                                "nom": "CUSSON",
-                                "prenom": "Paul",
+                                "nom": "BOUCLY",
+                                "prenom": "Caroline",
+                                "civilite": "Mme",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Directrice du projet Économie numérique, innovation et évaluation",
+                              "telephone": ""
+                            },
+                            {
+                              "personne": {
+                                "nom": "SEUX",
+                                "prenom": "Johan",
                                 "civilite": "M.",
                                 "grade": "",
-                                "texte_reference": [
-                                  {
-                                    "libelle": "NOR : ESRS1033029A JORF n°0054 du 5 mars 2011",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000023661816"
-                                  }
-                                ],
+                                "texte_reference": [],
                                 "adresse_courriel": []
                               },
                               "fonction": "Directeur du projet Analyse économique de l'industrie",
@@ -122499,26 +122627,7 @@
                               "telephone": ""
                             },
                             {
-                              "personne": {
-                                "nom": "GUILLET",
-                                "prenom": "Xavier",
-                                "civilite": "M.",
-                                "grade": "administrateur hors classe de l'INSEE",
-                                "texte_reference": [],
-                                "adresse_courriel": []
-                              },
-                              "fonction": "Directeur du projet Économie numérique, innovation et évaluation",
-                              "telephone": ""
-                            },
-                            {
-                              "personne": {
-                                "nom": "RACHIQ",
-                                "prenom": "Chakir",
-                                "civilite": "M.",
-                                "grade": "",
-                                "texte_reference": [],
-                                "adresse_courriel": []
-                              },
+                              "personne": {},
                               "fonction": "Directeur du projet Analyse économique des services marchands, du commerce et du tourisme",
                               "telephone": ""
                             }
@@ -122588,9 +122697,9 @@
                             },
                             {
                               "personne": {
-                                "nom": "MEISSONNIER",
-                                "prenom": "Solène",
-                                "civilite": "Mme",
+                                "nom": "PHILIPPOT",
+                                "prenom": "Matthieu",
+                                "civilite": "M.",
                                 "grade": "",
                                 "texte_reference": [],
                                 "adresse_courriel": []
@@ -122655,8 +122764,8 @@
                         },
                         {
                           "personne": {
-                            "nom": "DESVILLES",
-                            "prenom": "Chloé",
+                            "nom": "RIVET",
+                            "prenom": "Juliette",
                             "civilite": "Mme",
                             "grade": "",
                             "texte_reference": [],
@@ -122736,14 +122845,14 @@
                           "personnes": [
                             {
                               "personne": {
-                                "nom": "VECCHIATTO",
-                                "prenom": "Isabelle",
+                                "nom": "MORISSET",
+                                "prenom": "Angélique",
                                 "civilite": "Mme",
                                 "grade": "",
                                 "texte_reference": [],
                                 "adresse_courriel": []
                               },
-                              "fonction": "Chef de la mission",
+                              "fonction": "Cheffe de la mission",
                               "telephone": ""
                             }
                           ],
@@ -122812,9 +122921,21 @@
                             },
                             {
                               "personne": {
-                                "nom": "BUCCHINI",
-                                "prenom": "Pascal",
+                                "nom": "GOMEZ",
+                                "prenom": "Matthieu",
                                 "civilite": "M.",
+                                "grade": "",
+                                "texte_reference": [],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Chef du pôle IT & sécurité",
+                              "telephone": ""
+                            },
+                            {
+                              "personne": {
+                                "nom": "JAPPONT",
+                                "prenom": "Rudy",
+                                "civilite": "Mme",
                                 "grade": "",
                                 "texte_reference": [],
                                 "adresse_courriel": []
@@ -122824,14 +122945,14 @@
                             },
                             {
                               "personne": {
-                                "nom": "GOMEZ",
-                                "prenom": "Matthieu",
-                                "civilite": "M.",
+                                "nom": "LEPROVOST",
+                                "prenom": "Hélène",
+                                "civilite": "Mme",
                                 "grade": "",
                                 "texte_reference": [],
                                 "adresse_courriel": []
                               },
-                              "fonction": "Chef du pôle IT & sécurité",
+                              "fonction": "Cheffe du pôle Applications & outils collaboratifs",
                               "telephone": ""
                             }
                           ],
@@ -122988,6 +123109,53 @@
                                   "name": "fiche service-public",
                                   "type": "link",
                                   "href": "https://lannuaire.service-public.fr/gouvernement/d226cebb-962f-4739-8eaf-84c81432dd73",
+                                  "value": 1
+                                }
+                              ],
+                              "value": 1
+                            },
+                            {
+                              "id": "096eb463-1d36-4803-be32-3ac5a1d46023",
+                              "name": "Bureau des moyens, des services et de la logistique",
+                              "mission": "",
+                              "type_organisme": "Administration centrale (ou Ministère)",
+                              "formulaire_contact": [
+                                "https://www.entreprises.gouv.fr/dge/ecrire-a-la-dge"
+                              ],
+                              "site_internet": [
+                                {
+                                  "libelle": "",
+                                  "valeur": "https://www.entreprises.gouv.fr/"
+                                }
+                              ],
+                              "personnes": [
+                                {
+                                  "personne": {
+                                    "nom": "LE TACON",
+                                    "prenom": "Delphine",
+                                    "civilite": "Mme",
+                                    "grade": "attachée principale d'administration de l'Etat",
+                                    "texte_reference": [
+                                      {
+                                        "libelle": "JORF n°0242 du 16 octobre 2026",
+                                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054988332"
+                                      }
+                                    ],
+                                    "adresse_courriel": []
+                                  },
+                                  "fonction": "Cheffe du bureau",
+                                  "telephone": ""
+                                }
+                              ],
+                              "organigramme": [],
+                              "reseau_social": [],
+                              "texte_reference": [],
+                              "type": "Service Fils",
+                              "children": [
+                                {
+                                  "name": "fiche service-public",
+                                  "type": "link",
+                                  "href": "https://lannuaire.service-public.fr/gouvernement/096eb463-1d36-4803-be32-3ac5a1d46023",
                                   "value": 1
                                 }
                               ],
@@ -123181,53 +123349,6 @@
                                   "name": "fiche service-public",
                                   "type": "link",
                                   "href": "https://lannuaire.service-public.fr/gouvernement/338b867b-06e3-4f8a-8a71-581cc9c6657c",
-                                  "value": 1
-                                }
-                              ],
-                              "value": 1
-                            },
-                            {
-                              "id": "096eb463-1d36-4803-be32-3ac5a1d46023",
-                              "name": "Bureau des moyens, des services et de la logistique",
-                              "mission": "",
-                              "type_organisme": "Administration centrale (ou Ministère)",
-                              "formulaire_contact": [
-                                "https://www.entreprises.gouv.fr/dge/ecrire-a-la-dge"
-                              ],
-                              "site_internet": [
-                                {
-                                  "libelle": "",
-                                  "valeur": "https://www.entreprises.gouv.fr/"
-                                }
-                              ],
-                              "personnes": [
-                                {
-                                  "personne": {
-                                    "nom": "LE TACON",
-                                    "prenom": "Delphine",
-                                    "civilite": "Mme",
-                                    "grade": "attachée principale d'administration de l'Etat",
-                                    "texte_reference": [
-                                      {
-                                        "libelle": "JORF n°0242 du 16 octobre 2026",
-                                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054988332"
-                                      }
-                                    ],
-                                    "adresse_courriel": []
-                                  },
-                                  "fonction": "Cheffe du bureau",
-                                  "telephone": ""
-                                }
-                              ],
-                              "organigramme": [],
-                              "reseau_social": [],
-                              "texte_reference": [],
-                              "type": "Service Fils",
-                              "children": [
-                                {
-                                  "name": "fiche service-public",
-                                  "type": "link",
-                                  "href": "https://lannuaire.service-public.fr/gouvernement/096eb463-1d36-4803-be32-3ac5a1d46023",
                                   "value": 1
                                 }
                               ],
@@ -124376,7 +124497,12 @@
                                     "prenom": "Lionel",
                                     "civilite": "M.",
                                     "grade": "",
-                                    "texte_reference": [],
+                                    "texte_reference": [
+                                      {
+                                        "libelle": "JORF n°0292 du 15 décembre 2026",
+                                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253393"
+                                      }
+                                    ],
                                     "adresse_courriel": []
                                   },
                                   "fonction": "Secrétaire général",
@@ -149909,8 +150035,8 @@
                         "grade": "commissaire général",
                         "texte_reference": [
                           {
-                            "libelle": "JORF n°0049 du 27 février 2025",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051254156"
+                            "libelle": "JORF n°0291 du 13 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241298"
                           }
                         ],
                         "adresse_courriel": []
@@ -170307,14 +170433,14 @@
                         },
                         {
                           "personne": {
-                            "nom": "DECOURT",
-                            "prenom": "François",
+                            "nom": "COLLILIEUX",
+                            "prenom": "Thomas",
                             "civilite": "M.",
-                            "grade": "ingénieur général de l'armement",
+                            "grade": "ingénieur en chef de l'armement",
                             "texte_reference": [
                               {
-                                "libelle": "JORF n°0246 du 21 octobre 2026",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055002997"
+                                "libelle": "JORF n°0291 du 13 décembre 2026",
+                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241277"
                               }
                             ],
                             "adresse_courriel": []
@@ -201756,19 +201882,19 @@
                     },
                     {
                       "personne": {
-                        "nom": "DELFORGE",
-                        "prenom": "Alban",
+                        "nom": "COCONNIER",
+                        "prenom": "Stéphane",
                         "civilite": "M.",
-                        "grade": "administrateur des finances publiques",
+                        "grade": "",
                         "texte_reference": [
                           {
-                            "libelle": "JORF n°0267 du 18 novembre 2023",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048423599"
+                            "libelle": "JORF n°0291 du 13 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055242017"
                           }
                         ],
                         "adresse_courriel": []
                       },
-                      "fonction": "Agent comptable",
+                      "fonction": "Agent comptable (par intérim)",
                       "telephone": ""
                     }
                   ],
@@ -202079,19 +202205,19 @@
                     },
                     {
                       "personne": {
-                        "nom": "DELFORGE",
-                        "prenom": "Alban",
+                        "nom": "COCONNIER",
+                        "prenom": "Stéphane",
                         "civilite": "M.",
-                        "grade": "administrateur des finances publiques",
+                        "grade": "",
                         "texte_reference": [
                           {
-                            "libelle": "JORF n°0267 du 18 novembre 2023",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048423599"
+                            "libelle": "JORF n°0291 du 13 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055242017"
                           }
                         ],
                         "adresse_courriel": []
                       },
-                      "fonction": "Agent comptable",
+                      "fonction": "Agent comptable (par intérim)",
                       "telephone": "01 44 78 40 20"
                     }
                   ],
@@ -203828,8 +203954,8 @@
                         "grade": "",
                         "texte_reference": [
                           {
-                            "libelle": "JORF n°0269 du 21 novembre 2023",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048431258"
+                            "libelle": "JORF n°0290 du 12 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240840"
                           }
                         ],
                         "adresse_courriel": []
@@ -221165,14 +221291,14 @@
                         },
                         {
                           "personne": {
-                            "nom": "ANDRIEU",
-                            "prenom": "Maëlle",
+                            "nom": "BOUVELLE",
+                            "prenom": "Véronique",
                             "civilite": "Mme",
-                            "grade": "ingénieure divisionnaire de l'industrie et des mines",
+                            "grade": "",
                             "texte_reference": [],
                             "adresse_courriel": []
                           },
-                          "fonction": "Directrice du projet Sécurité des investissements et partenariats étrangers",
+                          "fonction": "Directrice du projet Protection des actifs stratégiques pour l'économie nationale",
                           "telephone": ""
                         },
                         {
@@ -221206,12 +221332,7 @@
                         },
                         {
                           "personne": {},
-                          "fonction": "Directeur du projet Protection des actifs stratégiques",
-                          "telephone": ""
-                        },
-                        {
-                          "personne": {},
-                          "fonction": "Directeur du projet Transformation numérique",
+                          "fonction": "Directrice du projet Sécurité des investissements et partenariats étrangers",
                           "telephone": ""
                         }
                       ],
@@ -221304,17 +221425,12 @@
                         },
                         {
                           "personne": {
-                            "nom": "BERGER",
-                            "prenom": "Stéphane",
-                            "civilite": "M.",
+                            "nom": "CELIER",
+                            "prenom": "Camille",
+                            "civilite": "Mme",
                             "grade": "",
                             "texte_reference": [],
-                            "adresse_courriel": [
-                              {
-                                "libelle": "",
-                                "valeur": "stephane.berger @finances.gouv.fr"
-                              }
-                            ]
+                            "adresse_courriel": []
                           },
                           "fonction": "Directeur du projet Matériaux",
                           "telephone": ""
@@ -221421,14 +221537,14 @@
                         },
                         {
                           "personne": {
-                            "nom": "GUILLAUMOT",
-                            "prenom": "Théo",
-                            "civilite": "M.",
+                            "nom": "MOSSER",
+                            "prenom": "Camille",
+                            "civilite": "Mme",
                             "grade": "",
                             "texte_reference": [],
                             "adresse_courriel": []
                           },
-                          "fonction": "Directeur du projet Relocalisation santé",
+                          "fonction": "Directeur du projet Industries de santé",
                           "telephone": ""
                         },
                         {
@@ -221492,18 +221608,6 @@
                         },
                         {
                           "personne": {
-                            "nom": "FRANÇOIS-PONCET",
-                            "prenom": "Thomas",
-                            "civilite": "M.",
-                            "grade": "",
-                            "texte_reference": [],
-                            "adresse_courriel": []
-                          },
-                          "fonction": "Directeur de projets Automobile",
-                          "telephone": ""
-                        },
-                        {
-                          "personne": {
                             "nom": "BOURGEAUX",
                             "prenom": "Jacques",
                             "civilite": "M.",
@@ -221516,6 +221620,18 @@
                         },
                         {
                           "personne": {
+                            "nom": "FRANÇOIS-PONCET",
+                            "prenom": "Thomas",
+                            "civilite": "M.",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Directrice du projet Industrie automobile",
+                          "telephone": ""
+                        },
+                        {
+                          "personne": {
                             "nom": "LENFANT",
                             "prenom": "Maud",
                             "civilite": "Mme",
@@ -221523,7 +221639,7 @@
                             "texte_reference": [],
                             "adresse_courriel": []
                           },
-                          "fonction": "Directrice du projet Équipementiers de l'énergie",
+                          "fonction": "Directrice du projet Industries des équipementiers de l’énergie",
                           "telephone": ""
                         },
                         {
@@ -221607,18 +221723,6 @@
                             "adresse_courriel": []
                           },
                           "fonction": "Cheffe du pôle structurel",
-                          "telephone": ""
-                        },
-                        {
-                          "personne": {
-                            "nom": "JEANNIN",
-                            "prenom": "Thomas",
-                            "civilite": "M.",
-                            "grade": "",
-                            "texte_reference": [],
-                            "adresse_courriel": []
-                          },
-                          "fonction": "Directeur du projet Industrie, fabriqué en France",
                           "telephone": ""
                         },
                         {
@@ -222011,7 +222115,7 @@
                           }
                         ]
                       },
-                      "fonction": "Responsable du pôle régulation des plates-formes numériques",
+                      "fonction": "Cheffe du pôle Régulation des plates-formes numériques",
                       "telephone": ""
                     }
                   ],
@@ -222036,24 +222140,7 @@
                       ],
                       "personnes": [
                         {
-                          "personne": {
-                            "nom": "PALIX",
-                            "prenom": "Aurélien",
-                            "civilite": "M.",
-                            "grade": "ingénieur en chef des mines",
-                            "texte_reference": [
-                              {
-                                "libelle": "JORF n°0242 du 18 octobre 2023",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048219128"
-                              }
-                            ],
-                            "adresse_courriel": [
-                              {
-                                "libelle": "",
-                                "valeur": "aurelien.palix@finances.gouv.fr"
-                              }
-                            ]
-                          },
+                          "personne": {},
                           "fonction": "Sous-directeur",
                           "telephone": ""
                         },
@@ -222180,13 +222267,15 @@
                           "telephone": "01 53 18 35 79"
                         },
                         {
-                          "personne": {},
+                          "personne": {
+                            "nom": "LEGRAND",
+                            "prenom": "Domitille",
+                            "civilite": "Mme",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
                           "fonction": "Directeur du projet Économie de la donnée",
-                          "telephone": ""
-                        },
-                        {
-                          "personne": {},
-                          "fonction": "Directeur du projet Espace",
                           "telephone": ""
                         },
                         {
@@ -222199,6 +222288,18 @@
                             "adresse_courriel": []
                           },
                           "fonction": "Directeur du projet Filière électronique",
+                          "telephone": ""
+                        },
+                        {
+                          "personne": {
+                            "nom": "AUTISSIER",
+                            "prenom": "Jean-Baptiste",
+                            "civilite": "M.",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Directeur du projet Politique spatiale",
                           "telephone": ""
                         }
                       ],
@@ -222249,25 +222350,49 @@
                           "telephone": ""
                         },
                         {
-                          "personne": {},
-                          "fonction": "Responsable Pôle Agenda international du numérique",
-                          "telephone": ""
-                        },
-                        {
-                          "personne": {},
+                          "personne": {
+                            "nom": "DIMIER",
+                            "prenom": "Cécile",
+                            "civilite": "Mme",
+                            "grade": "administratrice de l'État hors classe",
+                            "texte_reference": [
+                              {
+                                "libelle": "JORF n°0230 du 2 octobre 2026",
+                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054912728"
+                              }
+                            ],
+                            "adresse_courriel": []
+                          },
                           "fonction": "Responsable Pôle Réglementation",
                           "telephone": ""
                         },
                         {
                           "personne": {
-                            "nom": "CHKIRBANI",
-                            "prenom": "Btisam",
-                            "civilite": "Mme",
+                            "nom": "SAUVAGE",
+                            "prenom": "Frédéric",
+                            "civilite": "M.",
                             "grade": "",
                             "texte_reference": [],
                             "adresse_courriel": []
                           },
-                          "fonction": "Directrice du projet Postes et presse",
+                          "fonction": "Responsable Pôle Numérique et international",
+                          "telephone": ""
+                        },
+                        {
+                          "personne": {
+                            "nom": "EL HAMDI ALAOU",
+                            "prenom": "Zineb",
+                            "civilite": "M.",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Directeur du projet Marchés postaux et inclusion numérique",
+                          "telephone": ""
+                        },
+                        {
+                          "personne": {},
+                          "fonction": "Directeur du projet Télécoms et fréquence",
                           "telephone": ""
                         }
                       ],
@@ -222389,7 +222514,7 @@
                     },
                     {
                       "id": "48239883-4d2f-480c-95a2-e3df61b91af8",
-                      "name": "Secrétariat général du Conseil national du numérique",
+                      "name": "Secrétariat général du Conseil de l’intelligence artificielle et du numérique",
                       "mission": "",
                       "type_organisme": "Administration centrale (ou Ministère)",
                       "formulaire_contact": [
@@ -222600,53 +222725,26 @@
                         },
                         {
                           "personne": {
-                            "nom": "BEAUVOIS",
-                            "prenom": "Perrine",
+                            "nom": "JACQUES",
+                            "prenom": "Noémie-Angéla",
                             "civilite": "Mme",
-                            "grade": "administratrice de l'État",
-                            "texte_reference": [
-                              {
-                                "libelle": "NOR : FCPP1612090A JORF n°0121 du 26 mai 2016",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032584434"
-                              }
-                            ],
-                            "adresse_courriel": []
-                          },
-                          "fonction": "Directrice du projet Jeux olympiques",
-                          "telephone": ""
-                        },
-                        {
-                          "personne": {
-                            "nom": "DUMAZER",
-                            "prenom": "Joris",
-                            "civilite": "M.",
-                            "grade": "administrateur de l'État",
-                            "texte_reference": [
-                              {
-                                "libelle": "JORF n°0047 du 25 février 2024",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049192837"
-                              }
-                            ],
-                            "adresse_courriel": []
-                          },
-                          "fonction": "Directeur du projet Marques du tourisme et Tourisme pour tous",
-                          "telephone": ""
-                        },
-                        {
-                          "personne": {
-                            "nom": "LACOSTE",
-                            "prenom": "Olivier",
-                            "civilite": "M.",
-                            "grade": "administrateur de l'État",
+                            "grade": "",
                             "texte_reference": [],
-                            "adresse_courriel": [
-                              {
-                                "libelle": "",
-                                "valeur": "olivier.lacoste@finances.gouv.fr"
-                              }
-                            ]
+                            "adresse_courriel": []
                           },
-                          "fonction": "Directeur du projet Affaires juridiques et européennes",
+                          "fonction": "Directrice du projet Filières et tutelles opérateurs",
+                          "telephone": ""
+                        },
+                        {
+                          "personne": {
+                            "nom": "JOUBERT",
+                            "prenom": "Marie-Pierre",
+                            "civilite": "Mme",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Directrice du projet Innovation, économie et données",
                           "telephone": ""
                         },
                         {
@@ -222658,12 +222756,31 @@
                             "texte_reference": [],
                             "adresse_courriel": []
                           },
-                          "fonction": "Directrice du Tourisme durable",
+                          "fonction": "Directrice du projet Tourisme durable",
                           "telephone": ""
                         },
                         {
-                          "personne": {},
-                          "fonction": "Directeur du projet Innovation, économie et données",
+                          "personne": {
+                            "nom": "MOSSER",
+                            "prenom": "Camille",
+                            "civilite": "Mme",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Directrice du projet Attractivité, sports et grands évènements sportifs",
+                          "telephone": ""
+                        },
+                        {
+                          "personne": {
+                            "nom": "THIBERGE",
+                            "prenom": "Pauline",
+                            "civilite": "Mme",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Directrice du projet Affaires juridiques",
                           "telephone": ""
                         }
                       ],
@@ -222727,14 +222844,26 @@
                         },
                         {
                           "personne": {
-                            "nom": "BÉGARDS",
-                            "prenom": "Louis",
-                            "civilite": "M.",
+                            "nom": "CHKIRBANI",
+                            "prenom": "Btisam",
+                            "civilite": "Mme",
                             "grade": "",
                             "texte_reference": [],
                             "adresse_courriel": []
                           },
-                          "fonction": "Directeur du projet Commerce",
+                          "fonction": "Directeur du projet Economie des territoires",
+                          "telephone": ""
+                        },
+                        {
+                          "personne": {
+                            "nom": "GARNIER",
+                            "prenom": "Ingrid",
+                            "civilite": "Mme",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Directrice du projet Commerce",
                           "telephone": ""
                         },
                         {
@@ -222747,18 +222876,6 @@
                             "adresse_courriel": []
                           },
                           "fonction": "Directrice du projet Artisanat et restauration",
-                          "telephone": ""
-                        },
-                        {
-                          "personne": {
-                            "nom": "HENNEBELLE",
-                            "prenom": "Paul",
-                            "civilite": "M.",
-                            "grade": "",
-                            "texte_reference": [],
-                            "adresse_courriel": []
-                          },
-                          "fonction": "Directeur du projet Territoires",
                           "telephone": ""
                         }
                       ],
@@ -222810,19 +222927,31 @@
                         },
                         {
                           "personne": {
-                            "nom": "BOYER",
-                            "prenom": "Arnaud",
-                            "civilite": "M.",
+                            "nom": "BAYAT",
+                            "prenom": "Sarah",
+                            "civilite": "Mme",
+                            "grade": "",
+                            "texte_reference": [
+                              {
+                                "libelle": "JORF n°0045 du 23 février 2024",
+                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049184877"
+                              }
+                            ],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Directrice du projet Professions libérales et réglementées",
+                          "telephone": ""
+                        },
+                        {
+                          "personne": {
+                            "nom": "COLCLOUGH",
+                            "prenom": "Lorna",
+                            "civilite": "Mme",
                             "grade": "",
                             "texte_reference": [],
-                            "adresse_courriel": [
-                              {
-                                "libelle": "",
-                                "valeur": "arnaud.boyer@finances.gouv.fr"
-                              }
-                            ]
+                            "adresse_courriel": []
                           },
-                          "fonction": "Directeur du projet Plateformes numériques de services marchands",
+                          "fonction": "Directrice du projet Plateformes numériques de services marchands",
                           "telephone": ""
                         },
                         {
@@ -222852,11 +222981,6 @@
                             "adresse_courriel": []
                           },
                           "fonction": "Directeur du projet Services aux entreprises",
-                          "telephone": ""
-                        },
-                        {
-                          "personne": {},
-                          "fonction": "Directrice du projet Professions réglementées et libérales",
                           "telephone": ""
                         }
                       ],
@@ -223042,6 +223166,18 @@
                         },
                         {
                           "personne": {
+                            "nom": "BOILEVE",
+                            "prenom": "Félix",
+                            "civilite": "M.",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Directeur du projet Ecosystèmes d'innovation",
+                          "telephone": ""
+                        },
+                        {
+                          "personne": {
                             "nom": "HUGUET",
                             "prenom": "Julie",
                             "civilite": "Mme",
@@ -223117,13 +223253,15 @@
                           "telephone": ""
                         },
                         {
-                          "personne": {},
-                          "fonction": "Cheffe du pôle Droit public et formalités d'entreprises",
-                          "telephone": ""
-                        },
-                        {
-                          "personne": {},
-                          "fonction": "Directrice du projet Droit social et droit des entreprises",
+                          "personne": {
+                            "nom": "GREVET",
+                            "prenom": "Alexandre",
+                            "civilite": "M.",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Directeur du projet Droit de l'entreprise",
                           "telephone": ""
                         },
                         {
@@ -223136,6 +223274,18 @@
                             "adresse_courriel": []
                           },
                           "fonction": "Directrice du projet Entrepreneuriat et développement des entreprises",
+                          "telephone": ""
+                        },
+                        {
+                          "personne": {
+                            "nom": "VIDEMENT",
+                            "prenom": "Pierre",
+                            "civilite": "M.",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Directeur du projet Droit public et formalités d’entreprise",
                           "telephone": ""
                         }
                       ],
@@ -223222,6 +223372,18 @@
                           },
                           "fonction": "Cheffe du pôle libre circulation des produits",
                           "telephone": ""
+                        },
+                        {
+                          "personne": {
+                            "nom": "JEANNIN",
+                            "prenom": "Yannick",
+                            "civilite": "M.",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Directeur du projet Normalisation",
+                          "telephone": ""
                         }
                       ],
                       "organigramme": [],
@@ -223272,16 +223434,23 @@
                         },
                         {
                           "personne": {
-                            "nom": "CUSSON",
-                            "prenom": "Paul",
+                            "nom": "BOUCLY",
+                            "prenom": "Caroline",
+                            "civilite": "Mme",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Directrice du projet Économie numérique, innovation et évaluation",
+                          "telephone": ""
+                        },
+                        {
+                          "personne": {
+                            "nom": "SEUX",
+                            "prenom": "Johan",
                             "civilite": "M.",
                             "grade": "",
-                            "texte_reference": [
-                              {
-                                "libelle": "NOR : ESRS1033029A JORF n°0054 du 5 mars 2011",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000023661816"
-                              }
-                            ],
+                            "texte_reference": [],
                             "adresse_courriel": []
                           },
                           "fonction": "Directeur du projet Analyse économique de l'industrie",
@@ -223305,26 +223474,7 @@
                           "telephone": ""
                         },
                         {
-                          "personne": {
-                            "nom": "GUILLET",
-                            "prenom": "Xavier",
-                            "civilite": "M.",
-                            "grade": "administrateur hors classe de l'INSEE",
-                            "texte_reference": [],
-                            "adresse_courriel": []
-                          },
-                          "fonction": "Directeur du projet Économie numérique, innovation et évaluation",
-                          "telephone": ""
-                        },
-                        {
-                          "personne": {
-                            "nom": "RACHIQ",
-                            "prenom": "Chakir",
-                            "civilite": "M.",
-                            "grade": "",
-                            "texte_reference": [],
-                            "adresse_courriel": []
-                          },
+                          "personne": {},
                           "fonction": "Directeur du projet Analyse économique des services marchands, du commerce et du tourisme",
                           "telephone": ""
                         }
@@ -223394,9 +223544,9 @@
                         },
                         {
                           "personne": {
-                            "nom": "MEISSONNIER",
-                            "prenom": "Solène",
-                            "civilite": "Mme",
+                            "nom": "PHILIPPOT",
+                            "prenom": "Matthieu",
+                            "civilite": "M.",
                             "grade": "",
                             "texte_reference": [],
                             "adresse_courriel": []
@@ -223461,8 +223611,8 @@
                     },
                     {
                       "personne": {
-                        "nom": "DESVILLES",
-                        "prenom": "Chloé",
+                        "nom": "RIVET",
+                        "prenom": "Juliette",
                         "civilite": "Mme",
                         "grade": "",
                         "texte_reference": [],
@@ -223542,14 +223692,14 @@
                       "personnes": [
                         {
                           "personne": {
-                            "nom": "VECCHIATTO",
-                            "prenom": "Isabelle",
+                            "nom": "MORISSET",
+                            "prenom": "Angélique",
                             "civilite": "Mme",
                             "grade": "",
                             "texte_reference": [],
                             "adresse_courriel": []
                           },
-                          "fonction": "Chef de la mission",
+                          "fonction": "Cheffe de la mission",
                           "telephone": ""
                         }
                       ],
@@ -223618,9 +223768,21 @@
                         },
                         {
                           "personne": {
-                            "nom": "BUCCHINI",
-                            "prenom": "Pascal",
+                            "nom": "GOMEZ",
+                            "prenom": "Matthieu",
                             "civilite": "M.",
+                            "grade": "",
+                            "texte_reference": [],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Chef du pôle IT & sécurité",
+                          "telephone": ""
+                        },
+                        {
+                          "personne": {
+                            "nom": "JAPPONT",
+                            "prenom": "Rudy",
+                            "civilite": "Mme",
                             "grade": "",
                             "texte_reference": [],
                             "adresse_courriel": []
@@ -223630,14 +223792,14 @@
                         },
                         {
                           "personne": {
-                            "nom": "GOMEZ",
-                            "prenom": "Matthieu",
-                            "civilite": "M.",
+                            "nom": "LEPROVOST",
+                            "prenom": "Hélène",
+                            "civilite": "Mme",
                             "grade": "",
                             "texte_reference": [],
                             "adresse_courriel": []
                           },
-                          "fonction": "Chef du pôle IT & sécurité",
+                          "fonction": "Cheffe du pôle Applications & outils collaboratifs",
                           "telephone": ""
                         }
                       ],
@@ -223794,6 +223956,53 @@
                               "name": "fiche service-public",
                               "type": "link",
                               "href": "https://lannuaire.service-public.fr/gouvernement/d226cebb-962f-4739-8eaf-84c81432dd73",
+                              "value": 1
+                            }
+                          ],
+                          "value": 1
+                        },
+                        {
+                          "id": "096eb463-1d36-4803-be32-3ac5a1d46023",
+                          "name": "Bureau des moyens, des services et de la logistique",
+                          "mission": "",
+                          "type_organisme": "Administration centrale (ou Ministère)",
+                          "formulaire_contact": [
+                            "https://www.entreprises.gouv.fr/dge/ecrire-a-la-dge"
+                          ],
+                          "site_internet": [
+                            {
+                              "libelle": "",
+                              "valeur": "https://www.entreprises.gouv.fr/"
+                            }
+                          ],
+                          "personnes": [
+                            {
+                              "personne": {
+                                "nom": "LE TACON",
+                                "prenom": "Delphine",
+                                "civilite": "Mme",
+                                "grade": "attachée principale d'administration de l'Etat",
+                                "texte_reference": [
+                                  {
+                                    "libelle": "JORF n°0242 du 16 octobre 2026",
+                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054988332"
+                                  }
+                                ],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Cheffe du bureau",
+                              "telephone": ""
+                            }
+                          ],
+                          "organigramme": [],
+                          "reseau_social": [],
+                          "texte_reference": [],
+                          "type": "Service Fils",
+                          "children": [
+                            {
+                              "name": "fiche service-public",
+                              "type": "link",
+                              "href": "https://lannuaire.service-public.fr/gouvernement/096eb463-1d36-4803-be32-3ac5a1d46023",
                               "value": 1
                             }
                           ],
@@ -223991,53 +224200,6 @@
                             }
                           ],
                           "value": 1
-                        },
-                        {
-                          "id": "096eb463-1d36-4803-be32-3ac5a1d46023",
-                          "name": "Bureau des moyens, des services et de la logistique",
-                          "mission": "",
-                          "type_organisme": "Administration centrale (ou Ministère)",
-                          "formulaire_contact": [
-                            "https://www.entreprises.gouv.fr/dge/ecrire-a-la-dge"
-                          ],
-                          "site_internet": [
-                            {
-                              "libelle": "",
-                              "valeur": "https://www.entreprises.gouv.fr/"
-                            }
-                          ],
-                          "personnes": [
-                            {
-                              "personne": {
-                                "nom": "LE TACON",
-                                "prenom": "Delphine",
-                                "civilite": "Mme",
-                                "grade": "attachée principale d'administration de l'Etat",
-                                "texte_reference": [
-                                  {
-                                    "libelle": "JORF n°0242 du 16 octobre 2026",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054988332"
-                                  }
-                                ],
-                                "adresse_courriel": []
-                              },
-                              "fonction": "Cheffe du bureau",
-                              "telephone": ""
-                            }
-                          ],
-                          "organigramme": [],
-                          "reseau_social": [],
-                          "texte_reference": [],
-                          "type": "Service Fils",
-                          "children": [
-                            {
-                              "name": "fiche service-public",
-                              "type": "link",
-                              "href": "https://lannuaire.service-public.fr/gouvernement/096eb463-1d36-4803-be32-3ac5a1d46023",
-                              "value": 1
-                            }
-                          ],
-                          "value": 1
                         }
                       ],
                       "value": 1
@@ -224208,11 +224370,11 @@
                         "nom": "RIVIÈRE",
                         "prenom": "Pascal",
                         "civilite": "M.",
-                        "grade": "inspecteur général de l'INSEE",
+                        "grade": "ingénieur de la statistique, de l’économie et de la donnée",
                         "texte_reference": [
                           {
-                            "libelle": "JORF n°0008 du 10 janvier 2025",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050962896"
+                            "libelle": "JORF n°0290 du 12 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240410"
                           }
                         ],
                         "adresse_courriel": []
@@ -224462,19 +224624,23 @@
                       "personnes": [
                         {
                           "personne": {
-                            "nom": "BRIARD",
-                            "prenom": "Philippe",
+                            "nom": "BERNARD",
+                            "prenom": "Vincent",
                             "civilite": "M.",
                             "grade": "ingénieur de la statistique, de l’économie et de la donnée",
                             "texte_reference": [
                               {
-                                "libelle": "JORF n°0202 du 30 août 2026",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054762242"
+                                "libelle": "JORF n°0198 du 27 août 2025",
+                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052138265"
+                              },
+                              {
+                                "libelle": "JORF n°0290 du 12 décembre 2026",
+                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240410"
                               }
                             ],
                             "adresse_courriel": []
                           },
-                          "fonction": "Chef du département",
+                          "fonction": "Chef du département (par intérim)",
                           "telephone": "01 41 17 50 03"
                         }
                       ],
@@ -224602,6 +224768,10 @@
                                   {
                                     "libelle": "JORF n°0198 du 27 août 2025",
                                     "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052138265"
+                                  },
+                                  {
+                                    "libelle": "JORF n°0290 du 12 décembre 2026",
+                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240410"
                                   }
                                 ],
                                 "adresse_courriel": []
@@ -224831,7 +225001,7 @@
                                 "nom": "FRATACCI",
                                 "prenom": "Lisa",
                                 "civilite": "Mme",
-                                "grade": "ingénieur de la statistique, de l’économie et de la donnée",
+                                "grade": "ingénieure de la statistique, de l’économie et de la donnée",
                                 "texte_reference": [
                                   {
                                     "libelle": "JORF n°0060 du 11 mars 2026",
@@ -225785,8 +225955,8 @@
                                 "grade": "ingénieure de la statistique, de l’économie et de la donnée",
                                 "texte_reference": [
                                   {
-                                    "libelle": "JORF n° 0008 du 10 janvier 2025",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050962896"
+                                    "libelle": "JORF n°0290 du 12 décembre 2026",
+                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240410"
                                   }
                                 ],
                                 "adresse_courriel": []
@@ -225802,8 +225972,8 @@
                                 "grade": "attaché statisticien de l'INSEE",
                                 "texte_reference": [
                                   {
-                                    "libelle": "JORF n° 0008 du 10 janvier 2025",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050962896"
+                                    "libelle": "JORF n°0290 du 12 décembre 2026",
+                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240410"
                                   }
                                 ],
                                 "adresse_courriel": []
@@ -226700,8 +226870,8 @@
                             "grade": "attachée statisticienne de l'INSEE",
                             "texte_reference": [
                               {
-                                "libelle": "JORF n° 0008 du 10 janvier 2025",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050962896"
+                                "libelle": "JORF n°0290 du 12 décembre 2026",
+                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240410"
                               }
                             ],
                             "adresse_courriel": []
@@ -227611,8 +227781,8 @@
                             "grade": "attachée statisticienne de l'INSEE",
                             "texte_reference": [
                               {
-                                "libelle": "JORF n° 0008 du 10 janvier 2025",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050962896"
+                                "libelle": "JORF n°0290 du 12 décembre 2026",
+                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240410"
                               }
                             ],
                             "adresse_courriel": []
@@ -231150,11 +231320,11 @@
                         "nom": "SORBE",
                         "prenom": "Stéphane",
                         "civilite": "M.",
-                        "grade": "inspecteur général de l'INSEE",
+                        "grade": "ingénieur général de la statistique, de l’économie et de la donnée",
                         "texte_reference": [
                           {
-                            "libelle": "JORF n°0149 du 28 juin 2025",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051806559"
+                            "libelle": "JORF n°0276 du 26 novembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055144918"
                           }
                         ],
                         "adresse_courriel": []
@@ -233053,11 +233223,11 @@
                             "nom": "BOBIN",
                             "prenom": "Shanti",
                             "civilite": "Mme",
-                            "grade": "administratrice de l'État",
+                            "grade": "administratrice de l'État hors classe",
                             "texte_reference": [
                               {
-                                "libelle": "JORF n°0166 du 18 juillet 2026",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054440972"
+                                "libelle": "JORF n°0272 du 21 novembre 2026",
+                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055118683"
                               }
                             ],
                             "adresse_courriel": [
@@ -233685,15 +233855,11 @@
                             "nom": "CASTETS",
                             "prenom": "Armel",
                             "civilite": "M.",
-                            "grade": "administrateur de l'État",
+                            "grade": "administrateur de l'État hors classe",
                             "texte_reference": [
                               {
-                                "libelle": "JORF n°0012 du 16 janvier 2024",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048950166"
-                              },
-                              {
-                                "libelle": "JORF n°0288 du 13 décembre 2023",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048556257"
+                                "libelle": "JORF n°0271 du 20 novembre 2026",
+                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055112170"
                               }
                             ],
                             "adresse_courriel": []
@@ -238445,140 +238611,6 @@
                           "value": 1
                         }
                       ],
-                      "value": 1
-                    }
-                  ],
-                  "value": 1
-                },
-                {
-                  "id": "e1445961-a7f4-4dcd-b9ba-90bffcf70955",
-                  "name": "Mission interministérielle de coordination anti-fraude",
-                  "mission": "La Mission interministérielle de coordination anti-fraude est placée, par délégation du Premier ministre, auprès du ministre chargé du Budget. Elle assure la coordination de l’ensemble des administrations et organismes publics en matière de fraude aux finances publiques (fraude aux prélèvements obligatoires fiscaux et sociaux, fraude aux prestations sociales).\r\nElle exerce une veille en matière de fraude aux aides publiques. A ce titre, la mission est chargée, avec l'appui des services d'enquêtes administratifs et judiciaires et des autorités judiciaires concernés, de cartographier les dispositifs d'aide, de contribuer à évaluer leurs vulnérabilités, de partager les bonnes pratiques, de soutenir le déploiement de filtres et de mécanismes de blocage avant le versement d'aides indues, de mettre en alerte la communauté interministérielle sur les risques et schémas de fraude identifiés, de permettre à la communauté de les expertiser et de mettre en place les synergies nécessaires à une prise en charge interservices des fraudes.",
-                  "type_organisme": "Administration centrale (ou Ministère)",
-                  "formulaire_contact": [
-                    "https://www.demarches-simplifiees.fr/commencer/formulaire-de-contact-micaf"
-                  ],
-                  "site_internet": [
-                    {
-                      "libelle": "",
-                      "valeur": "https://www.economie.gouv.fr/micaf"
-                    }
-                  ],
-                  "personnes": [
-                    {
-                      "personne": {
-                        "nom": "BELFAYOL",
-                        "prenom": "Éric",
-                        "civilite": "M.",
-                        "grade": "administrateur de l'État hors classe",
-                        "texte_reference": [
-                          {
-                            "libelle": "JORF n°0270 du 19 novembre 2026",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055102873"
-                          }
-                        ],
-                        "adresse_courriel": []
-                      },
-                      "fonction": "Chef de la mission",
-                      "telephone": ""
-                    },
-                    {
-                      "personne": {
-                        "nom": "FOURNIER",
-                        "prenom": "Christine",
-                        "civilite": "Mme",
-                        "grade": "",
-                        "texte_reference": [],
-                        "adresse_courriel": []
-                      },
-                      "fonction": "Cheffe de projet Enjeux numériques",
-                      "telephone": ""
-                    },
-                    {
-                      "personne": {
-                        "nom": "THURIES",
-                        "prenom": "Philippe",
-                        "civilite": "M.",
-                        "grade": "",
-                        "texte_reference": [],
-                        "adresse_courriel": []
-                      },
-                      "fonction": "Chef de projet Enjeux de sécurité intérieure et de la coordination des comités opérationnels départementaux anti-fraude",
-                      "telephone": ""
-                    },
-                    {
-                      "personne": {
-                        "nom": "ALLAGAPEN",
-                        "prenom": "Éric",
-                        "civilite": "M.",
-                        "grade": "",
-                        "texte_reference": [],
-                        "adresse_courriel": []
-                      },
-                      "fonction": "Chef de projet Enjeux fiscaux et européens",
-                      "telephone": ""
-                    },
-                    {
-                      "personne": {
-                        "nom": "BARBIER",
-                        "prenom": "Pierre",
-                        "civilite": "M.",
-                        "grade": "",
-                        "texte_reference": [],
-                        "adresse_courriel": []
-                      },
-                      "fonction": "Chef de projet Enjeux sociaux",
-                      "telephone": ""
-                    },
-                    {
-                      "personne": {},
-                      "fonction": "Cheffe de projet en charge de la cellule de veille interministérielle antifraude aux aides publiques",
-                      "telephone": ""
-                    },
-                    {
-                      "personne": {
-                        "nom": "FRESSIN",
-                        "prenom": "Thomas",
-                        "civilite": "M.",
-                        "grade": "",
-                        "texte_reference": [],
-                        "adresse_courriel": []
-                      },
-                      "fonction": "Chef de projet en charge de la lutte contre la criminalité numérique en matière de finances publiques",
-                      "telephone": ""
-                    },
-                    {
-                      "personne": {
-                        "nom": "HATILIP",
-                        "prenom": "Nathalie",
-                        "civilite": "Mme",
-                        "grade": "",
-                        "texte_reference": [],
-                        "adresse_courriel": []
-                      },
-                      "fonction": "Secrétariat de direction",
-                      "telephone": ""
-                    }
-                  ],
-                  "organigramme": [
-                    {
-                      "libelle": "Organisation de la Mission interministérielle de coordination anti-fraude (MICAF)",
-                      "valeur": "https://www.economie.gouv.fr/micaf/comprendre-la-micaf/organisation"
-                    }
-                  ],
-                  "reseau_social": [],
-                  "texte_reference": [
-                    {
-                      "libelle": "Création d'une mission interministérielle de coordination anti-fraude (Décret)",
-                      "valeur": "https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000042121224"
-                    }
-                  ],
-                  "type": "Service Fils",
-                  "children": [
-                    {
-                      "name": "fiche service-public",
-                      "type": "link",
-                      "href": "https://lannuaire.service-public.fr/gouvernement/e1445961-a7f4-4dcd-b9ba-90bffcf70955",
                       "value": 1
                     }
                   ],
@@ -247318,8 +247350,8 @@
                                 "grade": "",
                                 "texte_reference": [
                                   {
-                                    "libelle": "JORF n°0263 du 11 novembre 2021",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044315631"
+                                    "libelle": "JORF n°0293 du 16 décembre 2026",
+                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260896"
                                   }
                                 ],
                                 "adresse_courriel": []
@@ -248002,24 +248034,24 @@
                                 "adresse_courriel": []
                               },
                               "fonction": "Directeur",
-                              "telephone": "01 60 76 42 19"
+                              "telephone": "01 60 76 40 40"
                             },
                             {
                               "personne": {
-                                "nom": "DELACOURT",
-                                "prenom": "Karine",
+                                "nom": "ASSAF",
+                                "prenom": "Estelle",
                                 "civilite": "Mme",
                                 "grade": "",
                                 "texte_reference": [],
                                 "adresse_courriel": [
                                   {
                                     "libelle": "",
-                                    "valeur": "karine.delacourt@telecom-em.eu"
+                                    "valeur": "estelle.assaf@imt-bs.eu"
                                   }
                                 ]
                               },
-                              "fonction": "Directrice du marketing et de la communication",
-                              "telephone": "01 60 76 46 21"
+                              "fonction": "Directrice du développement et de la valorisation",
+                              "telephone": "01 60 76 40 40"
                             }
                           ],
                           "organigramme": [],
@@ -266287,7 +266319,7 @@
                             },
                             {
                               "id": "db5f671f-4d76-454d-9bf6-0886279f9867",
-                              "name": "Bureau des administrateurs de l'Etat et des emplois fonctionnels - DGRH E1-2",
+                              "name": "Bureau des administrateurs de l'Etat et des emplois fonctionnels - DE SE 1-2",
                               "mission": "",
                               "type_organisme": "Administration centrale (ou Ministère)",
                               "formulaire_contact": [
@@ -266983,8 +267015,20 @@
                       ],
                       "personnes": [
                         {
-                          "personne": {},
-                          "fonction": "Sous-directeur",
+                          "personne": {
+                            "nom": "CECCONI",
+                            "prenom": "Géraldine",
+                            "civilite": "Mme",
+                            "grade": "administratrice de l'État hors classe",
+                            "texte_reference": [
+                              {
+                                "libelle": "JORF n°0277 du 27 novembre 2026",
+                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055151082"
+                              }
+                            ],
+                            "adresse_courriel": []
+                          },
+                          "fonction": "Sous-directrice",
                           "telephone": ""
                         },
                         {
@@ -325188,10 +325232,6 @@
                         "grade": "conseiller maître à la Cour des comptes",
                         "texte_reference": [
                           {
-                            "libelle": "JORF n°0270 du 22 novembre 2023",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048443842"
-                          },
-                          {
                             "libelle": "JORF n°0176 du 31 juillet 2025",
                             "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052010110"
                           }
@@ -334182,7 +334222,7 @@
                         "nom": "ZANATTA",
                         "prenom": "Philippe",
                         "civilite": "M.",
-                        "grade": "attaché principal des systèmes d'information et de communication",
+                        "grade": "attaché des systèmes d'information et de communication hors classe",
                         "texte_reference": [
                           {
                             "libelle": "JORF n°0237 du 9 octobre 2025",
@@ -334999,23 +335039,19 @@
                   "personnes": [
                     {
                       "personne": {
-                        "nom": "PIERRE",
-                        "prenom": "Cyrille",
-                        "civilite": "M.",
-                        "grade": "conseiller maître à la Cour des comptes",
+                        "nom": "ENGEL",
+                        "prenom": "Laurence",
+                        "civilite": "Mme",
+                        "grade": "conseillère maître à la Cour des comptes",
                         "texte_reference": [
                           {
-                            "libelle": "JORF n°0270 du 22 novembre 2023",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048443842"
-                          },
-                          {
-                            "libelle": "JORF n°0176 du 31 juillet 2025",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052010110"
+                            "libelle": "JORF n°0294 du 17 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273513"
                           }
                         ],
                         "adresse_courriel": []
                       },
-                      "fonction": "Président du conseil d'administration",
+                      "fonction": "Présidente du conseil d'administration",
                       "telephone": ""
                     },
                     {
@@ -336726,6 +336762,23 @@
                     "adresse_courriel": []
                   },
                   "fonction": "Conseiller numérique, cyber et renseignement",
+                  "telephone": ""
+                },
+                {
+                  "personne": {
+                    "nom": "MONNIER",
+                    "prenom": "Laëtitia",
+                    "civilite": "Mme",
+                    "grade": "",
+                    "texte_reference": [
+                      {
+                        "libelle": "JORF n°0292 du 15 décembre 2026",
+                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253414"
+                      }
+                    ],
+                    "adresse_courriel": []
+                  },
+                  "fonction": "Conseillère Justice et Affaires pénales",
                   "telephone": ""
                 }
               ],
@@ -338844,8 +338897,8 @@
                                 "grade": "conseiller d'administration",
                                 "texte_reference": [
                                   {
-                                    "libelle": "JORF n° 0025 du 30 janvier 2025",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051058836"
+                                    "libelle": "JORF n°0291 du 13 décembre 2026",
+                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241098"
                                   }
                                 ],
                                 "adresse_courriel": []
@@ -339176,8 +339229,8 @@
                                 "grade": "conseiller d'administration",
                                 "texte_reference": [
                                   {
-                                    "libelle": "JORF n° 0025 du 30 janvier 2025",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051058836"
+                                    "libelle": "JORF n°0291 du 13 décembre 2026",
+                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241098"
                                   }
                                 ],
                                 "adresse_courriel": []
@@ -341786,24 +341839,19 @@
                           "personnes": [
                             {
                               "personne": {
-                                "nom": "HUBERT",
-                                "prenom": "Virginie",
-                                "civilite": "Mme",
-                                "grade": "conseillère d'administration",
+                                "nom": "GLOIHEC",
+                                "prenom": "Loïc",
+                                "civilite": "M.",
+                                "grade": "conseiller d'administration",
                                 "texte_reference": [
                                   {
-                                    "libelle": "JORF n°0113 du 14 mai 2026",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054100750"
+                                    "libelle": "JORF n°0293 du 16 décembre 2026",
+                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259711"
                                   }
                                 ],
-                                "adresse_courriel": [
-                                  {
-                                    "libelle": "",
-                                    "valeur": "virginie.hubert@interieur.gouv.fr"
-                                  }
-                                ]
+                                "adresse_courriel": []
                               },
-                              "fonction": "Cheffe du bureau",
+                              "fonction": "Chef du bureau",
                               "telephone": ""
                             }
                           ],
@@ -351284,8 +351332,8 @@
                             "grade": "contrôleur général des services actifs de la police nationale",
                             "texte_reference": [
                               {
-                                "libelle": "JORF n° 0025 du 30 janvier 2025",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051058799"
+                                "libelle": "JORF n°0234 du 7 octobre 2026",
+                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054956610"
                               }
                             ],
                             "adresse_courriel": []
@@ -385342,8 +385390,20 @@
                   "telephone": ""
                 },
                 {
-                  "personne": {},
-                  "fonction": "Chef de cabinet adjoint, en charge des discours",
+                  "personne": {
+                    "nom": "LIEME",
+                    "prenom": "Loïc Dévane",
+                    "civilite": "M.",
+                    "grade": "",
+                    "texte_reference": [
+                      {
+                        "libelle": "JORF n°0292 du 15 décembre 2026",
+                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253492"
+                      }
+                    ],
+                    "adresse_courriel": []
+                  },
+                  "fonction": "Chef de cabinet adjoint",
                   "telephone": ""
                 },
                 {
@@ -385726,74 +385786,6 @@
                     "adresse_courriel": []
                   },
                   "fonction": "Directeur, secrétaire général adjoint",
-                  "telephone": ""
-                },
-                {
-                  "personne": {
-                    "nom": "SANDRETTO",
-                    "prenom": "Anne-Laure",
-                    "civilite": "Mme",
-                    "grade": "magistrate",
-                    "texte_reference": [
-                      {
-                        "libelle": "JORF n°0270 du 18 novembre 2025",
-                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052587754"
-                      }
-                    ],
-                    "adresse_courriel": []
-                  },
-                  "fonction": "Directrice du projet Procédure pénale numérique",
-                  "telephone": ""
-                },
-                {
-                  "personne": {
-                    "nom": "MEYER",
-                    "prenom": "Myriam",
-                    "civilite": "Mme",
-                    "grade": "",
-                    "texte_reference": [
-                      {
-                        "libelle": "JORF n°0228 du 30 septembre 2026",
-                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054914020"
-                      }
-                    ],
-                    "adresse_courriel": []
-                  },
-                  "fonction": "Directrice du projet Procédure civile numérique PORTALIS",
-                  "telephone": ""
-                },
-                {
-                  "personne": {
-                    "nom": "DEAL",
-                    "prenom": "Christophe",
-                    "civilite": "M.",
-                    "grade": "administrateur de l'État",
-                    "texte_reference": [
-                      {
-                        "libelle": "JORF n°0043 du 20 février 2025",
-                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051207253"
-                      }
-                    ],
-                    "adresse_courriel": []
-                  },
-                  "fonction": "Directeur de projet en charge de la coordination et du pilotage de projets ministériels",
-                  "telephone": ""
-                },
-                {
-                  "personne": {
-                    "nom": "BERGS",
-                    "prenom": "Paola",
-                    "civilite": "Mme",
-                    "grade": "",
-                    "texte_reference": [
-                      {
-                        "libelle": "JORF n°0018 du 22 janvier 2026",
-                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053392265"
-                      }
-                    ],
-                    "adresse_courriel": []
-                  },
-                  "fonction": "Déléguée ministérielle à l'encadrement supérieur",
                   "telephone": ""
                 }
               ],
@@ -390476,7 +390468,7 @@
                         "adresse_courriel": []
                       },
                       "fonction": "Cheffe du service",
-                      "telephone": "01 70 22 90 37"
+                      "telephone": "01 44 77 60 60"
                     },
                     {
                       "personne": {},
@@ -390641,19 +390633,7 @@
                           ],
                           "personnes": [
                             {
-                              "personne": {
-                                "nom": "BRUILLON",
-                                "prenom": "Bénédicte",
-                                "civilite": "Mme",
-                                "grade": "magistrate judiciaire",
-                                "texte_reference": [
-                                  {
-                                    "libelle": "JORF n°0102 du 30 avril 2026",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053981197"
-                                  }
-                                ],
-                                "adresse_courriel": []
-                              },
+                              "personne": {},
                               "fonction": "Cheffe du bureau",
                               "telephone": ""
                             }
@@ -390789,7 +390769,7 @@
                             "nom": "TRÉMOLIÈRE",
                             "prenom": "Alexandre",
                             "civilite": "M.",
-                            "grade": "maître des requêtes au Conseil d'État",
+                            "grade": "administrateur de l'État hors classe",
                             "texte_reference": [
                               {
                                 "libelle": "JORF n°0102 du 30 avril 2026",
@@ -391075,23 +391055,6 @@
                           },
                           "fonction": "Cheffe du département",
                           "telephone": ""
-                        },
-                        {
-                          "personne": {
-                            "nom": "MESPLOU",
-                            "prenom": "Guy",
-                            "civilite": "M.",
-                            "grade": "",
-                            "texte_reference": [
-                              {
-                                "libelle": "JORF n°0250 du 20 octobre 2024",
-                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050375396"
-                              }
-                            ],
-                            "adresse_courriel": []
-                          },
-                          "fonction": "Adjoint",
-                          "telephone": ""
                         }
                       ],
                       "organigramme": [],
@@ -391101,7 +391064,7 @@
                       "children": [
                         {
                           "id": "283d2e8b-602c-43f0-a6be-e9c521c98dcd",
-                          "name": "Bureau de la politique des archives",
+                          "name": "Bureau des archives de l'administration centrale",
                           "mission": "",
                           "type_organisme": "Administration centrale (ou Ministère)",
                           "formulaire_contact": [
@@ -391141,100 +391104,6 @@
                               "name": "fiche service-public",
                               "type": "link",
                               "href": "https://lannuaire.service-public.fr/gouvernement/283d2e8b-602c-43f0-a6be-e9c521c98dcd",
-                              "value": 1
-                            }
-                          ],
-                          "value": 1
-                        },
-                        {
-                          "id": "17ec62a9-358d-4bdc-8afa-050e6581f09a",
-                          "name": "Bureau de la politique documentaire",
-                          "mission": "",
-                          "type_organisme": "Administration centrale (ou Ministère)",
-                          "formulaire_contact": [
-                            "https://www.justice.gouv.fr/questions-au-ministere-justice"
-                          ],
-                          "site_internet": [
-                            {
-                              "libelle": "",
-                              "valeur": "https://www.justice.gouv.fr/"
-                            }
-                          ],
-                          "personnes": [
-                            {
-                              "personne": {
-                                "nom": "MEYER",
-                                "prenom": "Laurence",
-                                "civilite": "Mme",
-                                "grade": "",
-                                "texte_reference": [
-                                  {
-                                    "libelle": "JORF n° 0213 du 13 septembre 2025",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052238784"
-                                  }
-                                ],
-                                "adresse_courriel": []
-                              },
-                              "fonction": "Cheffe du bureau",
-                              "telephone": ""
-                            }
-                          ],
-                          "organigramme": [],
-                          "reseau_social": [],
-                          "texte_reference": [],
-                          "type": "Service Fils",
-                          "children": [
-                            {
-                              "name": "fiche service-public",
-                              "type": "link",
-                              "href": "https://lannuaire.service-public.fr/gouvernement/17ec62a9-358d-4bdc-8afa-050e6581f09a",
-                              "value": 1
-                            }
-                          ],
-                          "value": 1
-                        },
-                        {
-                          "id": "8a6ac518-ebf5-4e11-886a-42cfb1d8c49f",
-                          "name": "Mission du patrimoine mobilier",
-                          "mission": "Conformément à l'arrêté du 30 décembre 2019 relatif à l'organisation du secrétariat général et des directions du ministère de la justice, la mission du patrimoine mobilier définit la politique ministérielle en matière de patrimoine.",
-                          "type_organisme": "Administration centrale (ou Ministère)",
-                          "formulaire_contact": [
-                            "https://www.justice.gouv.fr/questions-au-ministere-justice"
-                          ],
-                          "site_internet": [
-                            {
-                              "libelle": "",
-                              "valeur": "https://www.justice.gouv.fr/"
-                            }
-                          ],
-                          "personnes": [
-                            {
-                              "personne": {
-                                "nom": "RICHARD",
-                                "prenom": "Keyne",
-                                "civilite": "M.",
-                                "grade": "",
-                                "texte_reference": [
-                                  {
-                                    "libelle": "JORF n° 0213 du 13 septembre 2025",
-                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052238784"
-                                  }
-                                ],
-                                "adresse_courriel": []
-                              },
-                              "fonction": "Chef de la mission",
-                              "telephone": ""
-                            }
-                          ],
-                          "organigramme": [],
-                          "reseau_social": [],
-                          "texte_reference": [],
-                          "type": "Service Fils",
-                          "children": [
-                            {
-                              "name": "fiche service-public",
-                              "type": "link",
-                              "href": "https://lannuaire.service-public.fr/gouvernement/8a6ac518-ebf5-4e11-886a-42cfb1d8c49f",
                               "value": 1
                             }
                           ],
@@ -391282,6 +391151,53 @@
                               "name": "fiche service-public",
                               "type": "link",
                               "href": "https://lannuaire.service-public.fr/gouvernement/91f9899d-ef8e-47e7-8ce3-5f466dfeba92",
+                              "value": 1
+                            }
+                          ],
+                          "value": 1
+                        },
+                        {
+                          "id": "8a6ac518-ebf5-4e11-886a-42cfb1d8c49f",
+                          "name": "Mission du patrimoine du mobilier",
+                          "mission": "Conformément à l'arrêté du 30 décembre 2019 relatif à l'organisation du secrétariat général et des directions du ministère de la justice, la mission du patrimoine mobilier définit la politique ministérielle en matière de patrimoine.",
+                          "type_organisme": "Administration centrale (ou Ministère)",
+                          "formulaire_contact": [
+                            "https://www.justice.gouv.fr/questions-au-ministere-justice"
+                          ],
+                          "site_internet": [
+                            {
+                              "libelle": "",
+                              "valeur": "https://www.justice.gouv.fr/"
+                            }
+                          ],
+                          "personnes": [
+                            {
+                              "personne": {
+                                "nom": "RICHARD",
+                                "prenom": "Keyne",
+                                "civilite": "M.",
+                                "grade": "",
+                                "texte_reference": [
+                                  {
+                                    "libelle": "JORF n° 0213 du 13 septembre 2025",
+                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052238784"
+                                  }
+                                ],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Chef de la mission",
+                              "telephone": ""
+                            }
+                          ],
+                          "organigramme": [],
+                          "reseau_social": [],
+                          "texte_reference": [],
+                          "type": "Service Fils",
+                          "children": [
+                            {
+                              "name": "fiche service-public",
+                              "type": "link",
+                              "href": "https://lannuaire.service-public.fr/gouvernement/8a6ac518-ebf5-4e11-886a-42cfb1d8c49f",
                               "value": 1
                             }
                           ],
@@ -393491,7 +393407,7 @@
                 },
                 {
                   "id": "4a6a5f45-b850-4069-aaf0-2484923be405",
-                  "name": "Comité Parcours et carrière - Justice",
+                  "name": "Délégation ministérielle à l'encadrement supérieur - Justice",
                   "mission": "",
                   "type_organisme": "Administration centrale (ou Ministère)",
                   "formulaire_contact": [
@@ -393505,8 +393421,20 @@
                   ],
                   "personnes": [
                     {
-                      "personne": {},
-                      "fonction": "Président",
+                      "personne": {
+                        "nom": "BERGS",
+                        "prenom": "Paola",
+                        "civilite": "Mme",
+                        "grade": "",
+                        "texte_reference": [
+                          {
+                            "libelle": "JORF n°0018 du 22 janvier 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053392265"
+                          }
+                        ],
+                        "adresse_courriel": []
+                      },
+                      "fonction": "Déléguée ministérielle à l'encadrement supérieur",
                       "telephone": ""
                     }
                   ],
@@ -393525,8 +393453,8 @@
                   "value": 1
                 },
                 {
-                  "id": "45b1f81e-d312-4577-ab81-938a0a676cb4",
-                  "name": "Direction du projet Procédure pénale numérique",
+                  "id": "e1d70338-fc02-471a-8c1b-9a79d4c3953e",
+                  "name": "Direction du programme Intelligence artificielle",
                   "mission": "",
                   "type_organisme": "Administration centrale (ou Ministère)",
                   "formulaire_contact": [
@@ -393540,8 +393468,148 @@
                   ],
                   "personnes": [
                     {
-                      "personne": {},
-                      "fonction": "Directeur de projet",
+                      "personne": {
+                        "nom": "FARGE DI MARIA",
+                        "prenom": "Élise",
+                        "civilite": "Mme",
+                        "grade": "",
+                        "texte_reference": [
+                          {
+                            "libelle": "délégation de signature 02/12/26",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055201824"
+                          }
+                        ],
+                        "adresse_courriel": []
+                      },
+                      "fonction": "Directrice de programme",
+                      "telephone": ""
+                    }
+                  ],
+                  "organigramme": [],
+                  "reseau_social": [],
+                  "texte_reference": [],
+                  "type": "Service Fils",
+                  "children": [
+                    {
+                      "name": "fiche service-public",
+                      "type": "link",
+                      "href": "https://lannuaire.service-public.fr/gouvernement/e1d70338-fc02-471a-8c1b-9a79d4c3953e",
+                      "value": 1
+                    }
+                  ],
+                  "value": 1
+                },
+                {
+                  "id": "8ee2802d-91ec-44af-8cff-86a54f1e3e4c",
+                  "name": "Direction du programme Procédure civile numérique PORTALIS",
+                  "mission": "",
+                  "type_organisme": "Administration centrale (ou Ministère)",
+                  "formulaire_contact": [
+                    "https://www.justice.gouv.fr/questions-au-ministere-justice"
+                  ],
+                  "site_internet": [
+                    {
+                      "libelle": "",
+                      "valeur": "https://www.justice.gouv.fr/"
+                    }
+                  ],
+                  "personnes": [
+                    {
+                      "personne": {
+                        "nom": "MEYER",
+                        "prenom": "Myriam",
+                        "civilite": "Mme",
+                        "grade": "",
+                        "texte_reference": [
+                          {
+                            "libelle": "JORF n°0228 du 30 septembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054914020"
+                          }
+                        ],
+                        "adresse_courriel": []
+                      },
+                      "fonction": "Directrice de programme",
+                      "telephone": ""
+                    }
+                  ],
+                  "organigramme": [],
+                  "reseau_social": [],
+                  "texte_reference": [],
+                  "type": "Service Fils",
+                  "children": [
+                    {
+                      "name": "fiche service-public",
+                      "type": "link",
+                      "href": "https://lannuaire.service-public.fr/gouvernement/8ee2802d-91ec-44af-8cff-86a54f1e3e4c",
+                      "value": 1
+                    }
+                  ],
+                  "value": 1
+                },
+                {
+                  "id": "45b1f81e-d312-4577-ab81-938a0a676cb4",
+                  "name": "Direction du programme Procédure pénale numérique",
+                  "mission": "",
+                  "type_organisme": "Administration centrale (ou Ministère)",
+                  "formulaire_contact": [
+                    "https://www.justice.gouv.fr/questions-au-ministere-justice"
+                  ],
+                  "site_internet": [
+                    {
+                      "libelle": "",
+                      "valeur": "https://www.justice.gouv.fr/"
+                    }
+                  ],
+                  "personnes": [
+                    {
+                      "personne": {
+                        "nom": "SANDRETTO",
+                        "prenom": "Anne-Laure",
+                        "civilite": "Mme",
+                        "grade": "magistrate",
+                        "texte_reference": [
+                          {
+                            "libelle": "JORF n°0270 du 18 novembre 2025",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052587754"
+                          }
+                        ],
+                        "adresse_courriel": []
+                      },
+                      "fonction": "Directrice de programme",
+                      "telephone": ""
+                    },
+                    {
+                      "personne": {
+                        "nom": "TOULEMONDE VILLARD",
+                        "prenom": "Lucie",
+                        "civilite": "Mme",
+                        "grade": "",
+                        "texte_reference": [
+                          {
+                            "libelle": "délégation de signature 02/12/26",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055201824"
+                          }
+                        ],
+                        "adresse_courriel": []
+                      },
+                      "fonction": "Directrice adjointe opérationnelle",
+                      "telephone": ""
+                    },
+                    {
+                      "personne": {
+                        "nom": "SEKKAKI",
+                        "prenom": "Karim",
+                        "civilite": "M.",
+                        "grade": "",
+                        "texte_reference": [
+                          {
+                            "libelle": "délégation de signature 02/12/26",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055201824"
+                          }
+                        ],
+                        "adresse_courriel": []
+                      },
+                      "fonction": "Directeur adjoint métier",
                       "telephone": ""
                     }
                   ],
@@ -393554,6 +393622,53 @@
                       "name": "fiche service-public",
                       "type": "link",
                       "href": "https://lannuaire.service-public.fr/gouvernement/45b1f81e-d312-4577-ab81-938a0a676cb4",
+                      "value": 1
+                    }
+                  ],
+                  "value": 1
+                },
+                {
+                  "id": "ea2e482b-8221-442b-811c-6b07233df89f",
+                  "name": "Direction du programme Services numériques des justiciables",
+                  "mission": "",
+                  "type_organisme": "Administration centrale (ou Ministère)",
+                  "formulaire_contact": [
+                    "https://www.justice.gouv.fr/questions-au-ministere-justice"
+                  ],
+                  "site_internet": [
+                    {
+                      "libelle": "",
+                      "valeur": "https://www.justice.gouv.fr/"
+                    }
+                  ],
+                  "personnes": [
+                    {
+                      "personne": {
+                        "nom": "RUOT",
+                        "prenom": "Robin",
+                        "civilite": "M.",
+                        "grade": "",
+                        "texte_reference": [
+                          {
+                            "libelle": "JORF n°0286 du 8 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055201824"
+                          }
+                        ],
+                        "adresse_courriel": []
+                      },
+                      "fonction": "Directeur de programme",
+                      "telephone": ""
+                    }
+                  ],
+                  "organigramme": [],
+                  "reseau_social": [],
+                  "texte_reference": [],
+                  "type": "Service Fils",
+                  "children": [
+                    {
+                      "name": "fiche service-public",
+                      "type": "link",
+                      "href": "https://lannuaire.service-public.fr/gouvernement/ea2e482b-8221-442b-811c-6b07233df89f",
                       "value": 1
                     }
                   ],
@@ -393617,51 +393732,6 @@
                   "value": 1
                 },
                 {
-                  "id": "3f22eb07-e230-4f49-84fd-14650b23f952",
-                  "name": "Délégation en charge de l'outre-mer",
-                  "mission": "",
-                  "type_organisme": "",
-                  "formulaire_contact": [],
-                  "site_internet": [],
-                  "personnes": [
-                    {
-                      "personne": {
-                        "nom": "NEYRAT",
-                        "prenom": "Fabien",
-                        "civilite": "M.",
-                        "grade": "",
-                        "texte_reference": [
-                          {
-                            "libelle": "JORF n°0236 du 9 octobre 2026",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054965187"
-                          }
-                        ],
-                        "adresse_courriel": []
-                      },
-                      "fonction": "Délégué",
-                      "telephone": ""
-                    }
-                  ],
-                  "organigramme": [],
-                  "reseau_social": [],
-                  "texte_reference": [
-                    {
-                      "libelle": "Arrêté du 29 janvier 2024 modifiant l'arrêté du 30 décembre 2019 relatif à l'organisation du secrétariat général et des directions du ministère de la justice",
-                      "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049054292"
-                    }
-                  ],
-                  "type": "Service Fils",
-                  "children": [
-                    {
-                      "name": "fiche service-public",
-                      "type": "link",
-                      "href": "https://lannuaire.service-public.fr/gouvernement/3f22eb07-e230-4f49-84fd-14650b23f952",
-                      "value": 1
-                    }
-                  ],
-                  "value": 1
-                },
-                {
                   "id": "58c0e813-f947-4d2a-a179-27e769b4878f",
                   "name": "Délégation en charge du developpement durable",
                   "mission": "",
@@ -393701,6 +393771,51 @@
                       "name": "fiche service-public",
                       "type": "link",
                       "href": "https://lannuaire.service-public.fr/gouvernement/58c0e813-f947-4d2a-a179-27e769b4878f",
+                      "value": 1
+                    }
+                  ],
+                  "value": 1
+                },
+                {
+                  "id": "3f22eb07-e230-4f49-84fd-14650b23f952",
+                  "name": "Délégation en charge de l'outre-mer",
+                  "mission": "",
+                  "type_organisme": "",
+                  "formulaire_contact": [],
+                  "site_internet": [],
+                  "personnes": [
+                    {
+                      "personne": {
+                        "nom": "NEYRAT",
+                        "prenom": "Fabien",
+                        "civilite": "M.",
+                        "grade": "",
+                        "texte_reference": [
+                          {
+                            "libelle": "JORF n°0236 du 9 octobre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054965187"
+                          }
+                        ],
+                        "adresse_courriel": []
+                      },
+                      "fonction": "Délégué",
+                      "telephone": ""
+                    }
+                  ],
+                  "organigramme": [],
+                  "reseau_social": [],
+                  "texte_reference": [
+                    {
+                      "libelle": "Arrêté du 29 janvier 2024 modifiant l'arrêté du 30 décembre 2019 relatif à l'organisation du secrétariat général et des directions du ministère de la justice",
+                      "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049054292"
+                    }
+                  ],
+                  "type": "Service Fils",
+                  "children": [
+                    {
+                      "name": "fiche service-public",
+                      "type": "link",
+                      "href": "https://lannuaire.service-public.fr/gouvernement/3f22eb07-e230-4f49-84fd-14650b23f952",
                       "value": 1
                     }
                   ],
@@ -408788,8 +408903,8 @@
                                     "grade": "conseiller d'administration",
                                     "texte_reference": [
                                       {
-                                        "libelle": "JORF n° 0025 du 30 janvier 2025",
-                                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051058836"
+                                        "libelle": "JORF n°0291 du 13 décembre 2026",
+                                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241098"
                                       }
                                     ],
                                     "adresse_courriel": []
@@ -409120,8 +409235,8 @@
                                     "grade": "conseiller d'administration",
                                     "texte_reference": [
                                       {
-                                        "libelle": "JORF n° 0025 du 30 janvier 2025",
-                                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051058836"
+                                        "libelle": "JORF n°0291 du 13 décembre 2026",
+                                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241098"
                                       }
                                     ],
                                     "adresse_courriel": []
@@ -411730,24 +411845,19 @@
                               "personnes": [
                                 {
                                   "personne": {
-                                    "nom": "HUBERT",
-                                    "prenom": "Virginie",
-                                    "civilite": "Mme",
-                                    "grade": "conseillère d'administration",
+                                    "nom": "GLOIHEC",
+                                    "prenom": "Loïc",
+                                    "civilite": "M.",
+                                    "grade": "conseiller d'administration",
                                     "texte_reference": [
                                       {
-                                        "libelle": "JORF n°0113 du 14 mai 2026",
-                                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054100750"
+                                        "libelle": "JORF n°0293 du 16 décembre 2026",
+                                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055259711"
                                       }
                                     ],
-                                    "adresse_courriel": [
-                                      {
-                                        "libelle": "",
-                                        "valeur": "virginie.hubert@interieur.gouv.fr"
-                                      }
-                                    ]
+                                    "adresse_courriel": []
                                   },
-                                  "fonction": "Cheffe du bureau",
+                                  "fonction": "Chef du bureau",
                                   "telephone": ""
                                 }
                               ],
@@ -424400,8 +424510,8 @@
                         "grade": "",
                         "texte_reference": [
                           {
-                            "libelle": "",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054643063"
+                            "libelle": "JORF n°0293 du 16 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260495"
                           }
                         ],
                         "adresse_courriel": []
@@ -424417,8 +424527,8 @@
                         "grade": "",
                         "texte_reference": [
                           {
-                            "libelle": "",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054643063"
+                            "libelle": "JORF n°0293 du 16 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260495"
                           }
                         ],
                         "adresse_courriel": []
@@ -424485,8 +424595,8 @@
                         "grade": "inspectrice générale des affaires sociales",
                         "texte_reference": [
                           {
-                            "libelle": "JORF n°0156 du 25 juin 2020 Texte n° 72",
-                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042033105"
+                            "libelle": "JORF n°0293 du 16 décembre 2026",
+                            "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260495"
                           }
                         ],
                         "adresse_courriel": []
@@ -432051,14 +432161,7 @@
                       "telephone": ""
                     },
                     {
-                      "personne": {
-                        "nom": "RIVET",
-                        "prenom": "Juliette",
-                        "civilite": "Mme",
-                        "grade": "",
-                        "texte_reference": [],
-                        "adresse_courriel": []
-                      },
+                      "personne": {},
                       "fonction": "Chargée de communication",
                       "telephone": "01 40 56 55 14"
                     },
@@ -451311,7 +451414,7 @@
                                 },
                                 {
                                   "id": "db5f671f-4d76-454d-9bf6-0886279f9867",
-                                  "name": "Bureau des administrateurs de l'Etat et des emplois fonctionnels - DGRH E1-2",
+                                  "name": "Bureau des administrateurs de l'Etat et des emplois fonctionnels - DE SE 1-2",
                                   "mission": "",
                                   "type_organisme": "Administration centrale (ou Ministère)",
                                   "formulaire_contact": [
@@ -452007,8 +452110,20 @@
                           ],
                           "personnes": [
                             {
-                              "personne": {},
-                              "fonction": "Sous-directeur",
+                              "personne": {
+                                "nom": "CECCONI",
+                                "prenom": "Géraldine",
+                                "civilite": "Mme",
+                                "grade": "administratrice de l'État hors classe",
+                                "texte_reference": [
+                                  {
+                                    "libelle": "JORF n°0277 du 27 novembre 2026",
+                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055151082"
+                                  }
+                                ],
+                                "adresse_courriel": []
+                              },
+                              "fonction": "Sous-directrice",
                               "telephone": ""
                             },
                             {
@@ -463531,19 +463646,19 @@
                 },
                 {
                   "personne": {
-                    "nom": "RIPART",
-                    "prenom": "Garance",
+                    "nom": "SEVEN",
+                    "prenom": "Morgane",
                     "civilite": "Mme",
                     "grade": "",
                     "texte_reference": [
                       {
-                        "libelle": "JORF n°0261 du 7 novembre 2026",
-                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055069778"
+                        "libelle": "JORF n°0292 du 15 décembre 2026",
+                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253425"
                       }
                     ],
                     "adresse_courriel": []
                   },
-                  "fonction": "Conseillère parlementaire",
+                  "fonction": "Conseillère parlementaire et élus",
                   "telephone": ""
                 },
                 {
@@ -472392,7 +472507,12 @@
                                 "prenom": "Lionel",
                                 "civilite": "M.",
                                 "grade": "",
-                                "texte_reference": [],
+                                "texte_reference": [
+                                  {
+                                    "libelle": "JORF n°0292 du 15 décembre 2026",
+                                    "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253393"
+                                  }
+                                ],
                                 "adresse_courriel": []
                               },
                               "fonction": "Secrétaire général",
@@ -495448,7 +495568,12 @@
                             "prenom": "Lionel",
                             "civilite": "M.",
                             "grade": "",
-                            "texte_reference": [],
+                            "texte_reference": [
+                              {
+                                "libelle": "JORF n°0292 du 15 décembre 2026",
+                                "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253393"
+                              }
+                            ],
                             "adresse_courriel": []
                           },
                           "fonction": "Secrétaire général",
@@ -552925,14 +553050,7 @@
                   "telephone": ""
                 },
                 {
-                  "personne": {
-                    "nom": "RIVET",
-                    "prenom": "Juliette",
-                    "civilite": "Mme",
-                    "grade": "",
-                    "texte_reference": [],
-                    "adresse_courriel": []
-                  },
+                  "personne": {},
                   "fonction": "Chargée de communication",
                   "telephone": "01 40 56 55 14"
                 },
@@ -567467,7 +567585,12 @@
                                     "prenom": "Lionel",
                                     "civilite": "M.",
                                     "grade": "",
-                                    "texte_reference": [],
+                                    "texte_reference": [
+                                      {
+                                        "libelle": "JORF n°0292 du 15 décembre 2026",
+                                        "valeur": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253393"
+                                      }
+                                    ],
                                     "adresse_courriel": []
                                   },
                                   "fonction": "Secrétaire général",
