@@ -81,7 +81,8 @@
           "name": "AnSu",
           "color": "#FF9575",
           "pitch": "Conception de séquences pédagogiques en classe impliquant l'IA générative pour les professeurs et les élèves",
-          "link": "https://adra.ansu-demo.net/",
+          "repository": "https://gitlab.com/digital-commons/world/european-union/france/administration/education-nationale/domaine/incubateur/projet/produit/ansu/ansu",
+          "link": "https://ansu.incubateur.education.gouv.fr",
           "dateStart": "2026-03-18",
           "phase": "construction",
           "phaseStart": "2026-03-18",
@@ -9574,23 +9575,6 @@
               ]
             },
             {
-              "name": "Elvire Baltus",
-              "domaine": "Développement",
-              "link": "",
-              "role": "Envergo - Chargée d&#39;études et déploiement ",
-              "id": "elvire.baltus",
-              "type": "member",
-              "value": 1,
-              "children": [
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/elvire.baltus",
-                  "value": 1
-                }
-              ]
-            },
-            {
               "name": "Gaspard Granger",
               "domaine": "Animation",
               "link": "https://linkedin.com/in/gaspard-granger",
@@ -9876,7 +9860,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 16
+          "value": 15
         },
         {
           "id": "epandage-facile",
@@ -11010,46 +10994,6 @@
                   "value": 1
                 }
               ]
-            },
-            {
-              "name": "Christel FIORINA",
-              "domaine": "Intraprenariat",
-              "link": "https://www.linkedin.com/in/christel-fiorina/",
-              "role": "Intrapreneur",
-              "id": "christel.fiorina",
-              "type": "member",
-              "value": 1,
-              "children": [
-                {
-                  "name": "link",
-                  "type": "link",
-                  "href": "https://www.linkedin.com/in/christel-fiorina/",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/christel.fiorina",
-                  "value": 1
-                }
-              ]
-            },
-            {
-              "name": "Patrice Guyot",
-              "domaine": "Intraprenariat",
-              "link": "",
-              "role": "Intraprenariat",
-              "id": "patrice.guyot",
-              "type": "member",
-              "value": 1,
-              "children": [
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/patrice.guyot",
-                  "value": 1
-                }
-              ]
             }
           ],
           "sponsors": [
@@ -11061,7 +11005,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 6
+          "value": 4
         },
         {
           "id": "jaden.gwadloup",
@@ -11903,30 +11847,6 @@
               ]
             },
             {
-              "name": "Jimmy Ch",
-              "domaine": "Autre",
-              "link": "",
-              "role": "Autre",
-              "id": "jimmy.chevallier",
-              "type": "member",
-              "github": "MrJimmyChevallier",
-              "value": 1,
-              "children": [
-                {
-                  "name": "github",
-                  "type": "github",
-                  "href": "https://github.com/MrJimmyChevallier",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/jimmy.chevallier",
-                  "value": 1
-                }
-              ]
-            },
-            {
               "name": "Kelly Héau",
               "domaine": "Déploiement",
               "link": "",
@@ -12074,7 +11994,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 12
+          "value": 11
         },
         {
           "id": "mon-contenu-accessible-mca",
@@ -12087,36 +12007,6 @@
           "phase": "investigation",
           "phaseStart": "2026-06-24",
           "children": [
-            {
-              "name": "Jean-Philippe Simonnet",
-              "domaine": "Intraprenariat",
-              "link": "https://www.linkedin.com/in/simonnet/?locale=fr",
-              "role": "Hospitalité numérique",
-              "id": "jean-philippe.simonnet",
-              "type": "member",
-              "github": "jpsimonnet",
-              "value": 1,
-              "children": [
-                {
-                  "name": "github",
-                  "type": "github",
-                  "href": "https://github.com/jpsimonnet",
-                  "value": 1
-                },
-                {
-                  "name": "link",
-                  "type": "link",
-                  "href": "https://www.linkedin.com/in/simonnet/?locale=fr",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/jean-philippe.simonnet",
-                  "value": 1
-                }
-              ]
-            },
             {
               "name": "Olivier Rousseau",
               "domaine": "Coaching",
@@ -12136,7 +12026,7 @@
             }
           ],
           "sponsors": [],
-          "value": 3
+          "value": 2
         },
         {
           "id": "mon-devis-sans-oublis",
@@ -15800,6 +15690,30 @@
                   "value": 1
                 }
               ]
+            },
+            {
+              "name": "Vincent Degove",
+              "domaine": "Développement",
+              "link": "",
+              "role": "Développeur",
+              "id": "vincent.degove",
+              "type": "member",
+              "github": "vdegove",
+              "value": 1,
+              "children": [
+                {
+                  "name": "github",
+                  "type": "github",
+                  "href": "https://github.com/vdegove",
+                  "value": 1
+                },
+                {
+                  "name": "fiche membre",
+                  "type": "link",
+                  "href": "https://espace-membre.incubateur.net/community/vincent.degove",
+                  "value": 1
+                }
+              ]
             }
           ],
           "sponsors": [
@@ -15818,7 +15732,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 9
+          "value": 10
         },
         {
           "id": "tuktuk",
@@ -16683,30 +16597,6 @@
               ]
             },
             {
-              "name": "Matteo Goracci",
-              "domaine": "Déploiement",
-              "link": "",
-              "role": "Chargé de déploiement",
-              "id": "matteo.goracci",
-              "type": "member",
-              "github": "matteo-goracci",
-              "value": 1,
-              "children": [
-                {
-                  "name": "github",
-                  "type": "github",
-                  "href": "https://github.com/matteo-goracci",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/matteo.goracci",
-                  "value": 1
-                }
-              ]
-            },
-            {
               "name": "Paul BALLESTRA",
               "domaine": "Développement",
               "link": "https://www.linkedin.com/in/paul-ballestra-a8861b265/",
@@ -16793,7 +16683,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 9
+          "value": 8
         },
         {
           "id": "acces.majeur.protege",
@@ -17210,6 +17100,36 @@
               ]
             },
             {
+              "name": "Paul Gaucher",
+              "domaine": "Développement",
+              "link": "https://paulinformatique.com",
+              "role": "Lead Développeur Full Stack",
+              "id": "paul.gaucher",
+              "type": "member",
+              "github": "pomarom",
+              "value": 1,
+              "children": [
+                {
+                  "name": "github",
+                  "type": "github",
+                  "href": "https://github.com/pomarom",
+                  "value": 1
+                },
+                {
+                  "name": "link",
+                  "type": "link",
+                  "href": "https://paulinformatique.com",
+                  "value": 1
+                },
+                {
+                  "name": "fiche membre",
+                  "type": "link",
+                  "href": "https://espace-membre.incubateur.net/community/paul.gaucher",
+                  "value": 1
+                }
+              ]
+            },
+            {
               "name": "Sofia Boulaarab",
               "domaine": "Design",
               "link": "",
@@ -17243,7 +17163,7 @@
               "type": "autre"
             }
           ],
-          "value": 18
+          "value": 19
         },
         {
           "id": "assistant-ia-civil",
@@ -17862,36 +17782,6 @@
                   "value": 1
                 }
               ]
-            },
-            {
-              "name": "Paul LAUNAY",
-              "domaine": "Développement",
-              "link": "https://github.com/gershon",
-              "role": "Developpeur",
-              "id": "paul.launay",
-              "type": "member",
-              "github": "gershon",
-              "value": 1,
-              "children": [
-                {
-                  "name": "github",
-                  "type": "github",
-                  "href": "https://github.com/gershon",
-                  "value": 1
-                },
-                {
-                  "name": "link",
-                  "type": "link",
-                  "href": "https://github.com/gershon",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/paul.launay",
-                  "value": 1
-                }
-              ]
             }
           ],
           "sponsors": [
@@ -17903,7 +17793,7 @@
               "type": "autre"
             }
           ],
-          "value": 16
+          "value": 15
         },
         {
           "id": "experts",
@@ -19714,6 +19604,36 @@
               ]
             },
             {
+              "name": "Paul Gaucher",
+              "domaine": "Développement",
+              "link": "https://paulinformatique.com",
+              "role": "Lead Développeur Full Stack",
+              "id": "paul.gaucher",
+              "type": "member",
+              "github": "pomarom",
+              "value": 1,
+              "children": [
+                {
+                  "name": "github",
+                  "type": "github",
+                  "href": "https://github.com/pomarom",
+                  "value": 1
+                },
+                {
+                  "name": "link",
+                  "type": "link",
+                  "href": "https://paulinformatique.com",
+                  "value": 1
+                },
+                {
+                  "name": "fiche membre",
+                  "type": "link",
+                  "href": "https://espace-membre.incubateur.net/community/paul.gaucher",
+                  "value": 1
+                }
+              ]
+            },
+            {
               "name": "Sofia Boulaarab",
               "domaine": "Design",
               "link": "",
@@ -19747,7 +19667,7 @@
               "type": "autre"
             }
           ],
-          "value": 18
+          "value": 19
         },
         {
           "id": "precontentieux.justice",
@@ -21277,6 +21197,29 @@
               ]
             },
             {
+              "name": "Paméla Oliva Gil",
+              "domaine": "Design",
+              "link": "https://www.linkedin.com/in/pam%C3%A9la-oliva-gil-b6b283a6/",
+              "role": "Product designer",
+              "id": "pamela.oliva-gil",
+              "type": "member",
+              "value": 1,
+              "children": [
+                {
+                  "name": "link",
+                  "type": "link",
+                  "href": "https://www.linkedin.com/in/pam%C3%A9la-oliva-gil-b6b283a6/",
+                  "value": 1
+                },
+                {
+                  "name": "fiche membre",
+                  "type": "link",
+                  "href": "https://espace-membre.incubateur.net/community/pamela.oliva-gil",
+                  "value": 1
+                }
+              ]
+            },
+            {
               "name": "Quentin Dallery",
               "domaine": "Produit",
               "link": "",
@@ -21409,7 +21352,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 14
+          "value": 15
         },
         {
           "id": "api-telerecours",
@@ -25596,36 +25539,6 @@
               ]
             },
             {
-              "name": "Jérémy Pinto",
-              "domaine": "Développement",
-              "link": "https://codeconut.fr",
-              "role": "Développeur Fullstack",
-              "id": "jeremy.pinto",
-              "type": "member",
-              "github": "JeremyPinto",
-              "value": 1,
-              "children": [
-                {
-                  "name": "github",
-                  "type": "github",
-                  "href": "https://github.com/JeremyPinto",
-                  "value": 1
-                },
-                {
-                  "name": "link",
-                  "type": "link",
-                  "href": "https://codeconut.fr",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/jeremy.pinto",
-                  "value": 1
-                }
-              ]
-            },
-            {
               "name": "Joe Achkar",
               "domaine": "Coaching",
               "link": "https://www.linkedin.com/in/joeachkar/",
@@ -25905,7 +25818,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 18
+          "value": 17
         },
         {
           "id": "la-bonne-alternance",
@@ -27246,69 +27159,6 @@
           "phaseStart": "2026-05-12",
           "children": [
             {
-              "name": "Emeline Guedes",
-              "domaine": "Intraprenariat",
-              "link": "",
-              "role": "Sponsor dans le cadre des Stratégies Nationales",
-              "id": "emeline.guedes",
-              "type": "member",
-              "value": 1,
-              "children": [
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/emeline.guedes",
-                  "value": 1
-                }
-              ]
-            },
-            {
-              "name": "Jocelyne Avia",
-              "domaine": "Support",
-              "link": "https://linkedin.com/in/a-jocelyne",
-              "role": "Chargée de support &amp; déploiement – Pass Sport",
-              "id": "jocelyne.avia",
-              "type": "member",
-              "value": 1,
-              "children": [
-                {
-                  "name": "link",
-                  "type": "link",
-                  "href": "https://linkedin.com/in/a-jocelyne",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/jocelyne.avia",
-                  "value": 1
-                }
-              ]
-            },
-            {
-              "name": "Julie Reimund",
-              "domaine": "Support",
-              "link": "https://www.linkedin.com/in/julie-reimund-177175242/",
-              "role": "Chargée de support et déploiement",
-              "id": "julie.reimund",
-              "type": "member",
-              "value": 1,
-              "children": [
-                {
-                  "name": "link",
-                  "type": "link",
-                  "href": "https://www.linkedin.com/in/julie-reimund-177175242/",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/julie.reimund",
-                  "value": 1
-                }
-              ]
-            },
-            {
               "name": "Julien Parmentier",
               "domaine": "Développement",
               "link": "https://www.linkedin.com/in/julien-parmentier-14982b81/",
@@ -27334,53 +27184,6 @@
                   "name": "fiche membre",
                   "type": "link",
                   "href": "https://espace-membre.incubateur.net/community/julien.parmentier",
-                  "value": 1
-                }
-              ]
-            },
-            {
-              "name": "Karel Cloarec",
-              "domaine": "Coaching",
-              "link": "https://www.linkedin.com/in/karelcloarec/",
-              "role": "Coaching ",
-              "id": "karel.cloarec",
-              "type": "member",
-              "github": "Karel2",
-              "value": 1,
-              "children": [
-                {
-                  "name": "github",
-                  "type": "github",
-                  "href": "https://github.com/Karel2",
-                  "value": 1
-                },
-                {
-                  "name": "link",
-                  "type": "link",
-                  "href": "https://www.linkedin.com/in/karelcloarec/",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/karel.cloarec",
-                  "value": 1
-                }
-              ]
-            },
-            {
-              "name": "Noé Malapris",
-              "domaine": "Autre",
-              "link": "",
-              "role": "Coordinateur Pass Sport",
-              "id": "noe.malapris",
-              "type": "member",
-              "value": 1,
-              "children": [
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/noe.malapris",
                   "value": 1
                 }
               ]
@@ -27471,7 +27274,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 10
+          "value": 5
         },
         {
           "id": "peba",
@@ -27717,6 +27520,23 @@
           "phase": "construction",
           "phaseStart": "2026-03-18",
           "children": [
+            {
+              "name": "Benjamin Richard",
+              "domaine": "Intraprenariat",
+              "link": "",
+              "role": "Intrapreneur JeVeuxAider.gouv.fr et API Engagement",
+              "id": "benjamin.richard",
+              "type": "member",
+              "value": 1,
+              "children": [
+                {
+                  "name": "fiche membre",
+                  "type": "link",
+                  "href": "https://espace-membre.incubateur.net/community/benjamin.richard",
+                  "value": 1
+                }
+              ]
+            },
             {
               "name": "Chloé Mollo",
               "domaine": "Produit",
@@ -28022,7 +27842,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 14
+          "value": 15
         },
         {
           "id": "portail-rse",
@@ -28036,40 +27856,6 @@
           "phase": "acceleration",
           "phaseStart": "2026-01-01",
           "children": [
-            {
-              "name": "Anicia Chiakh Oliviera",
-              "domaine": "Intraprenariat",
-              "link": "",
-              "role": "Stagiaire",
-              "id": "anicia.chiakh-oliviera",
-              "type": "member",
-              "value": 1,
-              "children": [
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/anicia.chiakh-oliviera",
-                  "value": 1
-                }
-              ]
-            },
-            {
-              "name": "Audrey Guillon",
-              "domaine": "Déploiement",
-              "link": "",
-              "role": "Chargée de déploiement / coach ",
-              "id": "audrey.guillon",
-              "type": "member",
-              "value": 1,
-              "children": [
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/audrey.guillon",
-                  "value": 1
-                }
-              ]
-            },
             {
               "name": "Camille Daniel",
               "domaine": "Développement",
@@ -28270,7 +28056,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 10
+          "value": 8
         },
         {
           "id": "psi",
@@ -33203,30 +32989,6 @@
               ]
             },
             {
-              "name": "Xavier RENAUDIN",
-              "domaine": "Développement",
-              "link": "",
-              "role": "Lead développeur",
-              "id": "xavier.renaudin",
-              "type": "member",
-              "github": "xavren",
-              "value": 1,
-              "children": [
-                {
-                  "name": "github",
-                  "type": "github",
-                  "href": "https://github.com/xavren",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/xavier.renaudin",
-                  "value": 1
-                }
-              ]
-            },
-            {
               "name": "Yasmina Hafidi",
               "domaine": "Intraprenariat",
               "link": "https://www.linkedin.com/feed/",
@@ -33259,7 +33021,7 @@
               "type": "operateur"
             }
           ],
-          "value": 5
+          "value": 4
         },
         {
           "id": "france-numerique-ensemble",
@@ -33608,29 +33370,6 @@
                   "value": 1
                 }
               ]
-            },
-            {
-              "name": "Thibault Tézier",
-              "domaine": "Coaching",
-              "link": "https://www.linkedin.com/in/thibault-t%C3%A9zier-67919a51/",
-              "role": "Coaching",
-              "id": "thibault.tezier",
-              "type": "member",
-              "value": 1,
-              "children": [
-                {
-                  "name": "link",
-                  "type": "link",
-                  "href": "https://www.linkedin.com/in/thibault-t%C3%A9zier-67919a51/",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/thibault.tezier",
-                  "value": 1
-                }
-              ]
             }
           ],
           "sponsors": [
@@ -33656,7 +33395,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 9
+          "value": 8
         },
         {
           "id": "idquart",
@@ -36189,36 +35928,6 @@
           "phaseStart": "2025-05-27",
           "children": [
             {
-              "name": "antoine seilles",
-              "domaine": "Coaching",
-              "link": "https://www.linkedin.com/in/antoineseilles/",
-              "role": "Coach",
-              "id": "antoine.seilles",
-              "type": "member",
-              "github": "natoine",
-              "value": 1,
-              "children": [
-                {
-                  "name": "github",
-                  "type": "github",
-                  "href": "https://github.com/natoine",
-                  "value": 1
-                },
-                {
-                  "name": "link",
-                  "type": "link",
-                  "href": "https://www.linkedin.com/in/antoineseilles/",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/antoine.seilles",
-                  "value": 1
-                }
-              ]
-            },
-            {
               "name": "Frédéric Lasseron",
               "domaine": "Intraprenariat",
               "link": "",
@@ -36275,7 +35984,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 4
+          "value": 3
         },
         {
           "id": "urbanvitaliz",
@@ -36308,6 +36017,29 @@
                   "name": "fiche membre",
                   "type": "link",
                   "href": "https://espace-membre.incubateur.net/community/amelie.quillet",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "name": "Camille Decroix",
+              "domaine": "Déploiement",
+              "link": "https://www.linkedin.com/in/camilledecroix/",
+              "role": "Chargée de déploiement de Recommandations collaboratives",
+              "id": "camille.decroix",
+              "type": "member",
+              "value": 1,
+              "children": [
+                {
+                  "name": "link",
+                  "type": "link",
+                  "href": "https://www.linkedin.com/in/camilledecroix/",
+                  "value": 1
+                },
+                {
+                  "name": "fiche membre",
+                  "type": "link",
+                  "href": "https://espace-membre.incubateur.net/community/camille.decroix",
                   "value": 1
                 }
               ]
@@ -36540,7 +36272,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 10
+          "value": 11
         }
       ]
     },
@@ -40624,23 +40356,6 @@
               ]
             },
             {
-              "name": "Benjamin Goullard",
-              "domaine": "Déploiement",
-              "link": "",
-              "role": "Déploiement",
-              "id": "benjamin.goullard",
-              "type": "member",
-              "value": 1,
-              "children": [
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/benjamin.goullard",
-                  "value": 1
-                }
-              ]
-            },
-            {
               "name": "Clémence RIVET",
               "domaine": "Déploiement",
               "link": "",
@@ -41024,7 +40739,7 @@
               "type": "operateur"
             }
           ],
-          "value": 18
+          "value": 17
         },
         {
           "id": "transition-ecologique-des-entreprises",
@@ -48724,30 +48439,6 @@
                   "value": 1
                 }
               ]
-            },
-            {
-              "name": "Freddy Trancart",
-              "domaine": "Autre",
-              "link": "",
-              "role": "DevOps",
-              "id": "freddy.trancart",
-              "type": "member",
-              "github": "FredDevOps",
-              "value": 1,
-              "children": [
-                {
-                  "name": "github",
-                  "type": "github",
-                  "href": "https://github.com/FredDevOps",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/freddy.trancart",
-                  "value": 1
-                }
-              ]
             }
           ],
           "sponsors": [
@@ -48759,7 +48450,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 3
+          "value": 2
         },
         {
           "id": "carte-archeologique-nationale",
@@ -48826,30 +48517,6 @@
           "phaseStart": "2025-07-15",
           "children": [
             {
-              "name": "Freddy Trancart",
-              "domaine": "Autre",
-              "link": "",
-              "role": "DevOps",
-              "id": "freddy.trancart",
-              "type": "member",
-              "github": "FredDevOps",
-              "value": 1,
-              "children": [
-                {
-                  "name": "github",
-                  "type": "github",
-                  "href": "https://github.com/FredDevOps",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/freddy.trancart",
-                  "value": 1
-                }
-              ]
-            },
-            {
               "name": "Goulven Champenois",
               "domaine": "Développement",
               "link": "https://pro.userland.fr/",
@@ -48889,7 +48556,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 3
+          "value": 2
         },
         {
           "id": "compte.rendu.vif",
@@ -49002,6 +48669,36 @@
                   "value": 1
                 }
               ]
+            },
+            {
+              "name": "Martin Ledoux",
+              "domaine": "Développement",
+              "link": "https://cv.mledoux.fr",
+              "role": "Développeur Web",
+              "id": "martin.ledoux",
+              "type": "member",
+              "github": "ledouxm",
+              "value": 1,
+              "children": [
+                {
+                  "name": "github",
+                  "type": "github",
+                  "href": "https://github.com/ledouxm",
+                  "value": 1
+                },
+                {
+                  "name": "link",
+                  "type": "link",
+                  "href": "https://cv.mledoux.fr",
+                  "value": 1
+                },
+                {
+                  "name": "fiche membre",
+                  "type": "link",
+                  "href": "https://espace-membre.incubateur.net/community/martin.ledoux",
+                  "value": 1
+                }
+              ]
             }
           ],
           "sponsors": [
@@ -49013,7 +48710,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 5
+          "value": 6
         },
         {
           "id": "culture_amateurs",
@@ -49415,6 +49112,36 @@
               ]
             },
             {
+              "name": "Martin Ledoux",
+              "domaine": "Développement",
+              "link": "https://cv.mledoux.fr",
+              "role": "Développeur Web",
+              "id": "martin.ledoux",
+              "type": "member",
+              "github": "ledouxm",
+              "value": 1,
+              "children": [
+                {
+                  "name": "github",
+                  "type": "github",
+                  "href": "https://github.com/ledouxm",
+                  "value": 1
+                },
+                {
+                  "name": "link",
+                  "type": "link",
+                  "href": "https://cv.mledoux.fr",
+                  "value": 1
+                },
+                {
+                  "name": "fiche membre",
+                  "type": "link",
+                  "href": "https://espace-membre.incubateur.net/community/martin.ledoux",
+                  "value": 1
+                }
+              ]
+            },
+            {
               "name": "Morgiane Meglouli",
               "domaine": "Coaching",
               "link": "https://www.linkedin.com/in/morgianemeglouli/",
@@ -49471,7 +49198,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 8
+          "value": 9
         },
         {
           "id": "euphrosyne",
@@ -50272,30 +49999,6 @@
               ]
             },
             {
-              "name": "Freddy Trancart",
-              "domaine": "Autre",
-              "link": "",
-              "role": "DevOps",
-              "id": "freddy.trancart",
-              "type": "member",
-              "github": "FredDevOps",
-              "value": 1,
-              "children": [
-                {
-                  "name": "github",
-                  "type": "github",
-                  "href": "https://github.com/FredDevOps",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/freddy.trancart",
-                  "value": 1
-                }
-              ]
-            },
-            {
               "name": "Ned Baldessin",
               "domaine": "Développement",
               "link": "",
@@ -50329,7 +50032,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 4
+          "value": 3
         },
         {
           "id": "portail-nationale-de-l-edition-accessible-et-adaptee",
@@ -50658,23 +50361,6 @@
               ]
             },
             {
-              "name": "Olga AUZILLAUD ",
-              "domaine": "Coaching",
-              "link": "",
-              "role": "Product Owner",
-              "id": "olga.auzillaud",
-              "type": "member",
-              "value": 1,
-              "children": [
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/olga.auzillaud",
-                  "value": 1
-                }
-              ]
-            },
-            {
               "name": "Valentine BOITELLE",
               "domaine": "Produit",
               "link": "https://linkedin.com/in/valentineboitelle",
@@ -50714,7 +50400,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 7
+          "value": 6
         },
         {
           "id": "basegun",
@@ -52000,36 +51686,6 @@
               ]
             },
             {
-              "name": "Pierre-Olivier Mauguet",
-              "domaine": "Développement",
-              "link": "http://pom421.github.io/",
-              "role": "Lead tech Fabrique de la DGFiP",
-              "id": "pierre-olivier.mauguet",
-              "type": "member",
-              "github": "pom421",
-              "value": 1,
-              "children": [
-                {
-                  "name": "github",
-                  "type": "github",
-                  "href": "https://github.com/pom421",
-                  "value": 1
-                },
-                {
-                  "name": "link",
-                  "type": "link",
-                  "href": "http://pom421.github.io/",
-                  "value": 1
-                },
-                {
-                  "name": "fiche membre",
-                  "type": "link",
-                  "href": "https://espace-membre.incubateur.net/community/pierre-olivier.mauguet",
-                  "value": 1
-                }
-              ]
-            },
-            {
               "name": "Sébastien  Guilminot",
               "domaine": "Intraprenariat",
               "link": "",
@@ -52056,7 +51712,7 @@
               "type": "administration-centrale"
             }
           ],
-          "value": 5
+          "value": 4
         },
         {
           "id": "simul-nr",
